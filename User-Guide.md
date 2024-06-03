@@ -69,7 +69,7 @@ Values such as the ApiKey, for instance, should be protected in this manner._
 
 - Click on the "LOG IN" button.
 
-![image.png](/.attachments/image-1b482182-23f3-4f54-80f8-abca7134bca4.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/51f7a172-3cba-4419-84ca-bbd59f4001e9)
 - Next, click on "Forgot your password?".
 
 ![image.png](/.attachments/image-fad2981b-dd07-4067-8a3a-377ea5f1cf67.png)
