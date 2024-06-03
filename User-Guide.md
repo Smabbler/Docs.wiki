@@ -1,7 +1,5 @@
 ## 1. Initial info
 
----
-
 ### 1.1. About Smabbler SaaS API
 
 - Smabbler SaaS API is, like the name suggests, internet facing API and associated infrastructure that allows the usage of the Smabbler Algorithm capabilities with ease, in well known, REST API format.
