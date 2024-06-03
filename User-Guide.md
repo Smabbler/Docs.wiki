@@ -61,9 +61,8 @@ If for any reason this is not an acceptable scenario for you, you may use anothe
 However, in reality, for sensitive information, it is recommended to use the Variables mechanism and set the respective values as Secret, and then utilize these variables in the appropriate places.
 Values such as the ApiKey, for instance, should be protected in this manner._
 
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/f3904d72-c99d-43ba-b3c4-2adf585115fb)
 ![image](https://github.com/Smabbler/PortalDocs/assets/171017870/91d6ea6f-5c4a-4427-bf7a-fc4d2cdfd419)
-
-![image.png](/.attachments/image-8c784d89-8d5b-48ff-9a83-c74a5b6dd2a2.png)
 
 ### 2.4. Reset password 
 
@@ -72,22 +71,22 @@ Values such as the ApiKey, for instance, should be protected in this manner._
 ![image](https://github.com/Smabbler/PortalDocs/assets/171017870/51f7a172-3cba-4419-84ca-bbd59f4001e9)
 - Next, click on "Forgot your password?".
 
-![image.png](/.attachments/image-fad2981b-dd07-4067-8a3a-377ea5f1cf67.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/a5120e2a-b2fe-4fe7-a847-a28e434fba88)
 
 - Then, press "Reset my password".
 
-![image.png](/.attachments/image-45d66238-1f8f-405d-b73c-2cb141bba935.png)
-- Enter your email . You should receive an email with a reset code.
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/2802a62a-3b90-4443-82e7-9ef0ae1a8e12)
+- You should receive an email with a reset code in 5 minutes.
 
-![image.png](/.attachments/image-9c845e6a-6c45-49c9-9456-3103fb317d38.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/63d5b5b0-218c-40fa-91fa-94aee9a386c7)
 
 - Enter the code provided in the email into the "Code" field and then provide your new password. Click on "Change Password".
 
-![image.png](/.attachments/image-30b0bd62-485c-41a4-a703-3b6c3757ae5a.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/e5134cab-df32-4617-8a1f-ed76ec2eb231)
 
 - You can now log in with your new password by clicking "Log in".
 
-![image.png](/.attachments/image-9ff9df59-88bd-4983-84b1-58ab27ded92b.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/8bacfb3a-bfcd-44e9-b871-11e783deefb6)
 
 ### 2.5. Steps (Postman)
 
