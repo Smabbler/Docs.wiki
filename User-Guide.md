@@ -82,11 +82,11 @@ Values such as the ApiKey, for instance, should be protected in this manner._
 
 - Enter the code provided in the email into the "Code" field and then provide your new password. Click on "Change Password".
 
-![image](https://github.com/Smabbler/PortalDocs/assets/171017870/e5134cab-df32-4617-8a1f-ed76ec2eb231)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/0afb3a09-4b97-44ca-99cc-82c94cec95cc)
 
 - You can now log in with your new password by clicking "Log in".
 
-![image](https://github.com/Smabbler/PortalDocs/assets/171017870/8bacfb3a-bfcd-44e9-b871-11e783deefb6)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/bacb8877-7ee0-49f2-8c3e-46690343ac9b)
 
 ### 2.5. Steps (Postman)
 
@@ -267,15 +267,15 @@ Values such as the ApiKey, for instance, should be protected in this manner._
 
 - On the product page "Auto-text-labeler | Beta", click "View purchase options" button.
 
-![obraz.png](/.attachments/obraz-7c057715-8540-4220-afb3-0b81bab6fd0f.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/f7af3dae-a6aa-4123-8f24-39d34c429d99)
 
 - On the next page, press "Subscribe" button.
 
-![obraz.png](/.attachments/obraz-6375ea13-4577-440b-9b75-e4de0dd36623.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/ed207195-8fc3-42ad-9e19-989da9939d88)
 
 - Important: Upon subscribing, a section containing the "Set up your account" button will appear at the top of the page. Make sure to click on this button.
 
-![obraz.png](/.attachments/obraz-1aff8d39-436b-41f3-a445-c858d376b1e4.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/d2daf4c5-46f2-4522-b360-bb10de85a31a)
 
 - If you prefer not to create a new account but want to upgrade your subscription, just provide us your already registered email with whitelist subscription type.
 
