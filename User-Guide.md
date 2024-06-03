@@ -4,8 +4,6 @@
 
 - Smabbler SaaS API is, like the name suggests, internet facing API and associated infrastructure that allows the usage of the Smabbler Algorithm capabilities with ease, in well known, REST API format.
 
----
-
 ### 1.2. API Structure
 
 - 4 endpoints in two groups
@@ -15,8 +13,6 @@
     - `/analyze/result`
   - `/algorithm`
     - `/algorithm/versions`
-
----
 
 ### 1.3. Statuses
 
@@ -32,11 +28,7 @@ During normal operation, four (`initialized` | `assigned` | `processed` | `faile
 
 The `unknown` status is given only in case of most critical issues and usually requires contacting support.
 
----
-
 ## 2. How To?
-
----
 
 ### 2.1. Assumptions
 
@@ -45,8 +37,6 @@ The `unknown` status is given only in case of most critical issues and usually r
 - Important note: Starting from version 10.14, Postman has begun the process of discontinuing support for collections for Scratch Pad mode, that is, for not logged-in (offline) users.
 For new installations, Scratch Pad will no longer be available, and for existing ones, it will be deprecated on August 16, 2023. To continue using collections, it will be necessary to use Postman in logged-in (online) mode.
 If for any reason this is not an acceptable scenario for you, you may use another API client, such as Insomnia - all described steps will be analogous.
-
----
 
 ### 2.2. Initial steps
 
@@ -58,8 +48,6 @@ If for any reason this is not an acceptable scenario for you, you may use anothe
   - `Password`
   - `API Key`
   - `API definition`
-
----
 
 ### 2.3. API Key
 
@@ -76,8 +64,6 @@ Values such as the ApiKey, for instance, should be protected in this manner._
 ![image.png](/.attachments/image-441def1c-2f77-481e-83b9-4fe9e9ae9f17.png)
 
 ![image.png](/.attachments/image-8c784d89-8d5b-48ff-9a83-c74a5b6dd2a2.png)
-
----
 
 ### 2.4. Reset password 
 
@@ -103,11 +89,7 @@ Values such as the ApiKey, for instance, should be protected in this manner._
 
 ![image.png](/.attachments/image-9ff9df59-88bd-4983-84b1-58ab27ded92b.png)
 
----
-
 ### 2.5. Steps (Postman)
-
----
 
 #### 2.5.1. Ensure that collection is correctly imported, with given structure:
 
@@ -119,8 +101,6 @@ Values such as the ApiKey, for instance, should be protected in this manner._
   - /algorithm
     - /algorithm/versions (GET)
 ```
-
----
 
 #### 2.5.2. Initialize analysis by sending request to `/analyze/initialize` with:
 
@@ -141,8 +121,6 @@ Values such as the ApiKey, for instance, should be protected in this manner._
 ```
 - Save it for future processing
 
----
-
 #### 2.5.3. (Optional) Fetch status of analysis by sending `/analyze/initialize` result to `/analyze/status` endpoint
 
 - Example request body:
@@ -160,8 +138,6 @@ Values such as the ApiKey, for instance, should be protected in this manner._
     "message": "Analyze was processed and results are waiting on fetch by limited period of time"
 }
 ```
-
----
 
 #### 2.5.4. Fetch result and associated status of analysis by sending `/analyze/initialize` result to `/analyze/result` endpoint
 - Example request body:
@@ -285,11 +261,7 @@ Values such as the ApiKey, for instance, should be protected in this manner._
 }
 ```
 
----
-
 ### 2.6. Upgrade user subscription type from Whitelist to AWS Marketplace
-
----
 
 #### 2.6.1. Scenario 1: User is not logged into their account with a Whitelist subscription
 - Open your web browser and navigate to our product page on AWS Marketplace: https://aws.amazon.com/marketplace/pp/prodview-deowi4tmwux72
