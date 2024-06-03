@@ -1,2 +1,1 @@
-Welcome to the PortalDocs wiki!!!
-test 1
+Welcome to the Smabbler Portal wiki page.
