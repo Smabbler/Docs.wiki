@@ -55,13 +55,13 @@ If for any reason this is not an acceptable scenario for you, you may use anothe
 - At its form, API Key is a alphanumeric, user unique string.
 - Each request should contain header `x-api-key` with given key.
 
-![obraz.png](/.attachments/obraz-67e0f18e-3c55-4a7a-ac98-61d2a3d98858.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/2d71e35e-7b7d-45c1-9787-0a65c9bf4077)
 
 **Important note**: _For the purpose of this guide, the presented examples show where to input the required values directly, at the point of use.
 However, in reality, for sensitive information, it is recommended to use the Variables mechanism and set the respective values as Secret, and then utilize these variables in the appropriate places.
 Values such as the ApiKey, for instance, should be protected in this manner._
 
-![image.png](/.attachments/image-441def1c-2f77-481e-83b9-4fe9e9ae9f17.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/91d6ea6f-5c4a-4427-bf7a-fc4d2cdfd419)
 
 ![image.png](/.attachments/image-8c784d89-8d5b-48ff-9a83-c74a5b6dd2a2.png)
 
