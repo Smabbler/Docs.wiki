@@ -279,10 +279,10 @@ Values such as the ApiKey, for instance, should be protected in this manner._
 
 - If you prefer not to create a new account but want to upgrade your subscription, just provide us your already registered email with whitelist subscription type.
 
-![image.png](/.attachments/image-6cd05734-2bc9-4019-be8f-1a64a0514555.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/4a15a4a5-4291-4ddd-bbd8-f05bb0708266)
 - You will be asked if you want to upgrade account, press upgrade button to proceed. You will be asked to log in.
 
-![image.png](/.attachments/image-869ff4f3-c6b9-41a6-a184-5fc0a1da99dd.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/3d13555d-a0a8-4e73-a7f3-4f4a762166a8)
 
 - After logging in, you will be redirected to a page with the "Upgrade" button. Click it. The Email field should display the email for which you are upgrading the subscription.
 
