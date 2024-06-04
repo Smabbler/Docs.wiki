@@ -290,15 +290,15 @@ Values such as the ApiKey, for instance, should be protected in this manner._
 
 - A window confirming the irreversible change of subscription will appear. Click "Yes".
 
-![obraz.png](/.attachments/obraz-edc67378-03f6-4925-85e8-5704510b7f5a.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/ab6b5371-1fc4-4381-8e64-943e98d86009)
 
 - An informational window confirming the successful subscription upgrade will be displayed.
 
-![image.png](/.attachments/image-4373f541-5896-42b3-abab-cbcbfad7ceaf.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/9d80f6c7-4fee-40a2-a567-ee344415dd3c)
 
 - To confirm, go to the "Account" tab in the "Subscription" section. The current subscription information, i.e., "AWSMarketplace," should appear in the "Subscription type" field.
 
-![obraz.png](/.attachments/obraz-d858b009-587c-4363-a2d8-4aeaf1277e70.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/150eea9a-b72c-48fd-8ec8-3ceb49760a69)
 
 #### 2.6.2. Scenario 2: User is logged into their account with a Whitelist subscription
 
@@ -306,31 +306,31 @@ Values such as the ApiKey, for instance, should be protected in this manner._
 
 - On the product page "Auto-text-labeler | Beta", click "View purchase options" button.
 
-![obraz.png](/.attachments/obraz-7c057715-8540-4220-afb3-0b81bab6fd0f.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/f7af3dae-a6aa-4123-8f24-39d34c429d99)
 
 - On the next page, press "Subscribe" button.
 
-![obraz.png](/.attachments/obraz-6375ea13-4577-440b-9b75-e4de0dd36623.png).
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/ed207195-8fc3-42ad-9e19-989da9939d88)
 
 - Important: Upon subscribing, a section containing the "Set up your account" button will appear at the top of the page. Make sure to click on this button.
 
-![obraz.png](/.attachments/obraz-1aff8d39-436b-41f3-a445-c858d376b1e4.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/d2daf4c5-46f2-4522-b360-bb10de85a31a)
 
 - You will be redirected to a page with the "Upgrade" button. Click it. The Email field should display the email for which you are upgrading the subscription.
 
-![image.png](/.attachments/image-0b4b4716-7a19-485b-b5c7-e4f2e574cd3f.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/167c1937-b034-4adc-9c2d-683d074962f1)
 
 - A window confirming the irreversible change of subscription will appear. Click "Yes".
 
-![obraz.png](/.attachments/obraz-859560dd-6d75-4f36-bd14-fed848c8a142.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/ab6b5371-1fc4-4381-8e64-943e98d86009)
 
 - An informational window confirming the successful subscription upgrade will be displayed.
 
-![image.png](/.attachments/image-25ba228a-8906-4997-b043-8ffad1e45fb3.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/9d80f6c7-4fee-40a2-a567-ee344415dd3c)
 
 - To confirm, go to the "Account" tab in the "Subscription" section. The current subscription information, i.e., "AWSMarketplace," should appear in the "Subscription type" field.
 
-![obraz.png](/.attachments/obraz-d858b009-587c-4363-a2d8-4aeaf1277e70.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/150eea9a-b72c-48fd-8ec8-3ceb49760a69)
 
 ## 3. Contact
 
