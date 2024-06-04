@@ -286,7 +286,7 @@ Values such as the ApiKey, for instance, should be protected in this manner._
 
 - After logging in, you will be redirected to a page with the "Upgrade" button. Click it. The Email field should display the email for which you are upgrading the subscription.
 
-![image.png](/.attachments/image-0b4b4716-7a19-485b-b5c7-e4f2e574cd3f.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/167c1937-b034-4adc-9c2d-683d074962f1)
 
 - A window confirming the irreversible change of subscription will appear. Click "Yes".
 
