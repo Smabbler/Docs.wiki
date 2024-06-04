@@ -4,19 +4,19 @@
 
 2. On the product page "Auto-text-labeler | Beta", click "View purchase options" button.
 
-![obraz.png](/.attachments/obraz-7c057715-8540-4220-afb3-0b81bab6fd0f.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/a5a58518-965d-4dce-8b5b-81da4f3039b2)
 
 3. On the next page, press "Subscribe" button.
 
-![image.png](/.attachments/image-0a90c7d6-8e57-4f71-930a-924e8e2f0710.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/c9d45f3c-f313-41b4-96e4-48beecc9bd07)
 
 4. Important: Upon subscribing, a section containing the "Set up your account" button will appear at the top of the page. Make sure to click on this button.
 
-![obraz.png](/.attachments/obraz-1aff8d39-436b-41f3-a445-c858d376b1e4.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/b255ad9f-250a-43d0-8b94-43be0afa8ee6)
 
 5. You will be redirected to a page where you can register your account.
 
-![image.png](/.attachments/image-f12acc6f-0a14-4784-a536-104a97cd22a0.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/491f31a6-2b0f-4b9a-837b-282ea4da1836)
 
 6. Upon successful registration, an informational window will appear confirming the successful completion of the registration process.
 
