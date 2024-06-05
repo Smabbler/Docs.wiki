@@ -279,7 +279,7 @@ Values such as the ApiKey, for instance, should be protected in this manner._
 
 - If you prefer not to create a new account but want to upgrade your subscription, just provide us your already registered email with whitelist subscription type.
 
-![image](https://github.com/Smabbler/PortalDocs/assets/171017870/4a15a4a5-4291-4ddd-bbd8-f05bb0708266)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/f3818693-3fe7-45b3-8928-670e5cd3eed7)
 - You will be asked if you want to upgrade account, press upgrade button to proceed. You will be asked to log in.
 
 ![image](https://github.com/Smabbler/PortalDocs/assets/171017870/40fd7bb8-816d-4953-85c6-0d64150f179e)
