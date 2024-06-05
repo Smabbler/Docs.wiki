@@ -4,19 +4,19 @@
 
 2. On the product page "Auto-text-labeler | Beta", click "View purchase options" button.
 
-![image](https://github.com/Smabbler/PortalDocs/assets/171017870/a5a58518-965d-4dce-8b5b-81da4f3039b2)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/18d652ba-12ef-4de3-b6f1-68da9fcb7039)
 
 3. On the next page, press "Subscribe" button.
 
-![image](https://github.com/Smabbler/PortalDocs/assets/171017870/c9d45f3c-f313-41b4-96e4-48beecc9bd07)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/59f762ff-598e-42d6-876a-2ed6cca8d2c1)
 
 4. Important: Upon subscribing, a section containing the "Set up your account" button will appear at the top of the page. Make sure to click on this button.
 
-![image](https://github.com/Smabbler/PortalDocs/assets/171017870/b255ad9f-250a-43d0-8b94-43be0afa8ee6)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/79c61b27-0744-47b8-871e-ace977215f4b)
 
 5. You will be redirected to a page where you can register your account.
 
-![image](https://github.com/Smabbler/PortalDocs/assets/171017870/491f31a6-2b0f-4b9a-837b-282ea4da1836)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/757a4036-0f9b-41d1-8908-5294ea88dfad)
 
 6. Upon successful registration, an informational window will appear confirming the successful completion of the registration process.
 
@@ -33,10 +33,10 @@
 9. On the home page, click "Log in" button, and you can log in using the temporary password sent to you via email.
 
 ![image](https://github.com/Smabbler/PortalDocs/assets/171017870/d8d3cf08-2ddf-493f-a6b7-dc1a255c87bd)
-![image](https://github.com/Smabbler/PortalDocs/assets/171017870/4e3e76fd-a61a-4482-b12b-e37c00d2bb8a)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/ae72cde7-cd37-4608-9853-050defa8bc03)
 
 10. In this step, you need to enter a new password that meets all the specified requirements. 
 
-![image](https://github.com/Smabbler/PortalDocs/assets/171017870/288c9c52-445f-4a6b-895c-96eb5bfebc30)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/9af6e7df-92d3-48fb-a4bb-99f17699ae46)
 
 11. Now you can log in with your new password and start using our application.
