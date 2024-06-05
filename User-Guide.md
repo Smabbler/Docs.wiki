@@ -322,7 +322,7 @@ Values such as the ApiKey, for instance, should be protected in this manner._
 
 - A window confirming the irreversible change of subscription will appear. Click "Yes".
 
-![image](https://github.com/Smabbler/PortalDocs/assets/171017870/ab6b5371-1fc4-4381-8e64-943e98d86009)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/b9c1b46e-83c5-44d4-beba-4bc31f68f187)
 
 - An informational window confirming the successful subscription upgrade will be displayed.
 
