@@ -20,11 +20,11 @@
 
 6. Upon successful registration, an informational window will appear confirming the successful completion of the registration process.
 
-![image.png](/.attachments/image-e2572657-59a1-4904-bfe2-40d57c027cc3.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/267dca64-2b35-4a64-81c5-a64a48641054)
 
 7. After registration, you should receive a welcome email with a temporary password.
 
-![image.png](/.attachments/image-af1c1f29-7dc9-4121-a9b9-2e5a14a62e6c.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/1972a115-3533-4326-a434-0d9a73ff921a)
 
 8. If you attempt to register again, you will be redirected to the product page with a message indicating that your account is already registered in our system.
 
