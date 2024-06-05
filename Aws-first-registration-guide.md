@@ -28,15 +28,15 @@
 
 8. If you attempt to register again, you will be redirected to the product page with a message indicating that your account is already registered in our system.
 
-![image.png](/.attachments/image-3baec35d-d49a-4146-9b18-ef618d2ea058.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/0b2c59a5-0b58-4c0b-987e-d65a818e287c)
 
-9. On the product page, click "Log in" button, and you can log in using the temporary password sent to you via email.
+9. On the home page, click "Log in" button, and you can log in using the temporary password sent to you via email.
 
-![image.png](/.attachments/image-bc94ae43-3d9a-477f-8e0e-3ff5e10bd911.png)
-![image.png](/.attachments/image-00409872-3589-44a1-81f2-190c9fcf676f.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/d8d3cf08-2ddf-493f-a6b7-dc1a255c87bd)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/4e3e76fd-a61a-4482-b12b-e37c00d2bb8a)
 
 10. In this step, you need to enter a new password that meets all the specified requirements. 
 
-![image.png](/.attachments/image-c81bfc85-3b33-49b5-af39-93535569c9e2.png)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/288c9c52-445f-4a6b-895c-96eb5bfebc30)
 
 11. Now you can log in with your new password and start using our application.
