@@ -267,15 +267,15 @@ Values such as the ApiKey, for instance, should be protected in this manner._
 
 - On the product page "Auto-text-labeler | Beta", click "View purchase options" button.
 
-![image](https://github.com/Smabbler/PortalDocs/assets/171017870/4632d0aa-509e-4f84-a2df-5cd579c66c30)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/5b4d081e-eaba-4438-8771-264dbc48c60e)
 
 - On the next page, press "Subscribe" button.
 
-![image](https://github.com/Smabbler/PortalDocs/assets/171017870/d1862095-3206-4988-9d8a-bff88d20b97e)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/1184ac41-70db-43d8-94b6-9ff17a85f158)
 
 - Important: Upon subscribing, a section containing the "Set up your account" button will appear at the top of the page. Make sure to click on this button.
 
-![image](https://github.com/Smabbler/PortalDocs/assets/171017870/b0fc0cd6-8e49-40d9-aaaf-ce3bad85d748)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/0f4aa373-2731-4361-b876-74c29325543f)
 
 - If you prefer not to create a new account but want to upgrade your subscription, just provide us your already registered email with whitelist subscription type.
 
@@ -290,7 +290,7 @@ Values such as the ApiKey, for instance, should be protected in this manner._
 
 - A window confirming the irreversible change of subscription will appear. Click "Yes".
 
-![image](https://github.com/Smabbler/PortalDocs/assets/171017870/69a3a71c-36db-4ca1-9ddf-78e8e0454677)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/67c93a22-8d63-477a-8139-827c095de95c)
 
 - An informational window confirming the successful subscription upgrade will be displayed.
 
@@ -306,19 +306,19 @@ Values such as the ApiKey, for instance, should be protected in this manner._
 
 - On the product page "Auto-text-labeler | Beta", click "View purchase options" button.
 
-![image](https://github.com/Smabbler/PortalDocs/assets/171017870/f7af3dae-a6aa-4123-8f24-39d34c429d99)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/a8c8e926-744d-4edc-a61a-ec100abc60e9)
 
 - On the next page, press "Subscribe" button.
 
-![image](https://github.com/Smabbler/PortalDocs/assets/171017870/ed207195-8fc3-42ad-9e19-989da9939d88)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/84d73b09-9d87-44f5-97e0-af33ba62e636)
 
 - Important: Upon subscribing, a section containing the "Set up your account" button will appear at the top of the page. Make sure to click on this button.
 
-![image](https://github.com/Smabbler/PortalDocs/assets/171017870/d2daf4c5-46f2-4522-b360-bb10de85a31a)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/c570ad04-82a4-49a4-befb-7c3d1da959ba)
 
 - You will be redirected to a page with the "Upgrade" button. Click it. The Email field should display the email for which you are upgrading the subscription.
 
-![image](https://github.com/Smabbler/PortalDocs/assets/171017870/167c1937-b034-4adc-9c2d-683d074962f1)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/b823e7c0-047d-40a4-a473-7943b21f4075)
 
 - A window confirming the irreversible change of subscription will appear. Click "Yes".
 
