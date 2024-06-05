@@ -1,4 +1,4 @@
 Environments:
 ### Beta
-* Portal url: https://beta.cloud.smabbler.com/
-* Aws product url: https://aws.amazon.com/marketplace/pp/prodview-slsrmfr7mpwuw
+* [Portal](https://beta.cloud.smabbler.com)
+* [Aws product](https://aws.amazon.com/marketplace/pp/prodview-slsrmfr7mpwuw)
