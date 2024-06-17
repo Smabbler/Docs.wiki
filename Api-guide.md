@@ -40,9 +40,7 @@ If for any reason this is not an acceptable scenario for you, you may use anothe
 
 ### 2.2. Initial steps
 
-- API definition is usually distributed in [OpenAPI](https://www.openapis.org/) format or Postman collection with dedicated extensions.
-- On non-production envs (which prod.api.smabbler.com is part of) new features and changes could be adopted quite dynamic
-  - As such, please ensure that you have the latest version of API definition
+- Any tool to handle http requests
 - Ensure that you received:
   - `Username`
   - `Password`
@@ -66,7 +64,7 @@ Values such as the ApiKey, for instance, should be protected in this manner._
 
 ### 2.4. Steps
 
-#### 2.4.1. Ensure that collection is correctly imported, with given structure:
+#### 2.4.1. Prepare to handle given requests (requests body are visible in smabbler api tab):
 
 ```
   - /analyze
