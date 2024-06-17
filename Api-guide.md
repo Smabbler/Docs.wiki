@@ -1,1 +1,237 @@
-Temp
+## 1. Initial info
+
+### 1.1. About Smabbler SaaS API
+
+- Smabbler SaaS API is, like the name suggests, internet facing API and associated infrastructure that allows the usage of the Smabbler Algorithm capabilities with ease, in well known, REST API format.
+
+### 1.2. API Structure
+
+- 4 endpoints in two groups
+  - `/analyze`
+    - `/analyze/initialize`
+    - `/analyze/status`
+    - `/analyze/result`
+  - `/algorithm`
+    - `/algorithm/versions`
+
+### 1.3. Statuses
+
+There are 5 valid analysis statuses:
+
+- `initialized` -> analysis was initialized
+- `assigned`   -> analysis was assigned to processing node and waiting on being processed
+- `processed`  -> analysis was processed and results waiting  
+- `failed`     -> analysis failed due to reason mentioned in _message_ part of response
+- `unknown`    -> status of analysis is unknown.
+
+During normal operation, four (`initialized` | `assigned` | `processed` | `failed`) statuses are used to represent state of analysis.
+
+The `unknown` status is given only in case of most critical issues and usually requires contacting support.
+
+## 2. How To?
+
+### 2.1. Assumptions
+
+- That tool of choice used to send requests to API is already configured and in place.
+- Whole use-case will be made using Postman, with Postman collection version of API definition.
+- Important note: Starting from version 10.14, Postman has begun the process of discontinuing support for collections for Scratch Pad mode, that is, for not logged-in (offline) users.
+For new installations, Scratch Pad will no longer be available, and for existing ones, it will be deprecated on August 16, 2023. To continue using collections, it will be necessary to use Postman in logged-in (online) mode.
+If for any reason this is not an acceptable scenario for you, you may use another API client, such as Insomnia - all described steps will be analogous.
+
+### 2.2. Initial steps
+
+- API definition is usually distributed in [OpenAPI](https://www.openapis.org/) format or Postman collection with dedicated extensions.
+- On non-production envs (which prod.api.smabbler.com is part of) new features and changes could be adopted quite dynamic
+  - As such, please ensure that you have the latest version of API definition
+- Ensure that you received:
+  - `Username`
+  - `Password`
+  - `API Key`
+  - `API definition`
+
+### 2.3. API Key
+
+- Each user should have its own, dedicated API Key, which will be used to enable usage of API, and enforce limits, according to given Usage Plan.
+- At its form, API Key is a alphanumeric, user unique string.
+- Each request should contain header `x-api-key` with given key.
+
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/2d71e35e-7b7d-45c1-9787-0a65c9bf4077)
+
+**Important note**: _For the purpose of this guide, the presented examples show where to input the required values directly, at the point of use.
+However, in reality, for sensitive information, it is recommended to use the Variables mechanism and set the respective values as Secret, and then utilize these variables in the appropriate places.
+Values such as the ApiKey, for instance, should be protected in this manner._
+
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/f3904d72-c99d-43ba-b3c4-2adf585115fb)
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/91d6ea6f-5c4a-4427-bf7a-fc4d2cdfd419)
+
+### 2.4. Steps
+
+#### 2.4.1. Ensure that collection is correctly imported, with given structure:
+
+```
+  - /analyze
+    - /analyze/initialize (POST)
+    - /analyze/status     (POST)
+    - /analyze/result     (POST)
+  - /algorithm
+    - /algorithm/versions (GET)
+```
+
+#### 2.4.2. Initialize analysis by sending request to `/analyze/initialize` with:
+
+- Valid `algorithmVersion` (which could be obtained from `/algorithm/versions` endpoint) 
+- And `text` which is what you would like to analyze
+- Example request body:
+```
+{
+  "algorithmVersion": "devices",
+  "text": "Dear [Name of Customer Support Representative], I am writing this email to express my disappointment and frustration with the AGD equipment that I recently purchased from your company."
+}
+```
+- As a response, json with `operationId` will be given, in a form of:
+```
+{
+    "operationId": "987654aa-123b-44dd-c567-1234567890"
+}
+```
+- Save it for future processing
+
+#### 2.4.3. (Optional) Fetch status of analysis by sending `/analyze/initialize` result to `/analyze/status` endpoint
+
+- Example request body:
+```
+{
+    "operationId": "987654aa-123b-44dd-c567-1234567890"
+}
+```
+
+- Typical response looks like follows:
+```
+{
+    "operationId": "987654aa-123b-44dd-c567-1234567890",
+    "status": "processed",
+    "message": "Analyze was processed and results are waiting on fetch by limited period of time"
+}
+```
+
+#### 2.4.4. Fetch result and associated status of analysis by sending `/analyze/initialize` result to `/analyze/result` endpoint
+- Example request body:
+```
+{
+    "operationId": "987654aa-123b-44dd-c567-1234567890",
+    "status": "processed",
+    "message": "Analyze result is ready and could be found under 'result'",
+    "result": {
+        "Id": "1688457241607",
+        "Items": [
+            {
+                "IsEmpty": false,
+                "Group": "cr",
+                "Field": "cr",
+                "OriginId": "S_0",
+                "Text": "Water pump failed due to blown capacitor. Capacitor was replaced and unit restarted to then find pump bearings heavily worn.",
+                "PartText": "-",
+                "Model": "@topic",
+                "Category": "#replacement",
+                "Result": "*invalid item replacement",
+                "Object": "capacitor",
+                "MatchA": "capacitor",
+                "CategoryMatchA": null,
+                "BaseMatchA": "capacitor",
+                "AttributeValueA": null,
+                "MatchB": "replacement",
+                "CategoryMatchB": "-",
+                "BaseMatchB": "replacement",
+                "AttributeValueB": "-",
+                "Cells": [...]
+            },        
+            {
+                "IsEmpty": false,
+                "Group": "cr",
+                "Field": "cr",
+                "OriginId": "S_0",
+                "Text": "Water pump failed due to blown capacitor. Capacitor was replaced and unit restarted to then find pump bearings heavily worn.",
+                "PartText": "-",
+                "Model": "@product issue",
+                "Category": "#burst / burned out",
+                "Result": "blown capacitor",
+                "Object": "capacitor",
+                "MatchA": "capacitor",
+                "CategoryMatchA": null,
+                "BaseMatchA": "capacitor",
+                "AttributeValueA": null,
+                "MatchB": ".blow",
+                "CategoryMatchB": "-",
+                "BaseMatchB": "blown",
+                "AttributeValueB": "-",
+                "Cells": [...]
+            },
+            {
+                "IsEmpty": false,
+                "Group": "cr",
+                "Field": "cr",
+                "OriginId": "S_0",
+                "Text": "Water pump failed due to blown capacitor. Capacitor was replaced and unit restarted to then find pump bearings heavily worn.",
+                "PartText": "-",
+                "Model": "@product issue",
+                "Category": "#mechanical failure",
+                "Result": ".deterioration",
+                "Object": "pump bearing",
+                "MatchA": "bearing",
+                "CategoryMatchA": null,
+                "BaseMatchA": "pump bearings",
+                "AttributeValueA": null,
+                "MatchB": ".deterioration",
+                "CategoryMatchB": "-",
+                "BaseMatchB": "worn",
+                "AttributeValueB": "-",
+                "Cells": [...]
+            },
+            {
+                "IsEmpty": false,
+                "Group": "cr",
+                "Field": "cr",
+                "OriginId": "S_0",
+                "Text": "Water pump failed due to blown capacitor. Capacitor was replaced and unit restarted to then find pump bearings heavily worn.",
+                "PartText": "-",
+                "Model": "@devices",
+                "Category": "#pumps",
+                "Result": "water pump",
+                "Object": "water pump",
+                "MatchA": "water pump",
+                "CategoryMatchA": null,
+                "BaseMatchA": "water pump",
+                "AttributeValueA": null,
+                "MatchB": "-",
+                "CategoryMatchB": "-",
+                "BaseMatchB": "-",
+                "AttributeValueB": "-",
+                "Cells": [...]
+            },
+            {
+                "IsEmpty": false,
+                "Group": "cr",
+                "Field": "cr",
+                "OriginId": "S_0",
+                "Text": "Water pump failed due to blown capacitor. Capacitor was replaced and unit restarted to then find pump bearings heavily worn.",
+                "PartText": "-",
+                "Model": "@devices",
+                "Category": "#condenser",
+                "Result": "capacitor",
+                "Object": "capacitor",
+                "MatchA": "capacitor",
+                "CategoryMatchA": null,
+                "BaseMatchA": "capacitor",
+                "AttributeValueA": null,
+                "MatchB": "-",
+                "CategoryMatchB": "-",
+                "BaseMatchB": "-",
+                "AttributeValueB": "-",
+                "Cells": [...]
+            },
+            ...
+        ],
+    ...
+    }
+}
+```
