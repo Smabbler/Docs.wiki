@@ -39,7 +39,7 @@ If you choose the `CSV file` path:
 2. As your file is uploaded, select a column with a unique ID (step 1) and a column with text for analysis (step 2). If you need to review the original file, use the `Preview CSV` tab above. In Step 3, you can choose any columns from the original file that you wish to include in the results file.
 3. Next, select a predefined topical model or your own text model (if activated) and click the `Analyze` button to start.
 
-#### 1.2.1. CSV Analysis Results
+#### 1.2.1. CSV File Analysis Results
 
 Once the analysis process is finished, you will see three buttons:
 
