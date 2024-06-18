@@ -1,1 +1,53 @@
-Test
+## 1. Analysis Guide
+
+In the **Analysis** section, you can analyze your own text (up to 4000 characters), choose a random quote, or upload a CSV file containing your dataset.
+
+
+### 1.1. Text Path Analysis
+
+If you choose the `Text` path:
+
+1. Select a predefined topical model or your own text model (if activated). Clicking on a predefined model will display more information about it underneath.
+2. Insert your own text in the text field area or choose from ready-made example sentences. Once the analysis is finished, you will see a results page with five tabs.
+
+#### 1.1.1. Text Path Analysis Results
+
+- `CLASSIFICATION`
+  - In the table, you'll find the model used for processing your sentence, the category, and the result recognized by the applied model. The "Match A and B" section provides an explanation of the result.
+
+- `CLAUSES`
+  - Here, your sentence(s) are broken down into smaller parts called clauses.
+
+- `PHRASES`
+  - Here, your sentence(s) are broken down into their constituent parts and classified into various grammatical phrases to help you understand their structure and relationships within the sentences.
+
+- `GRAMMAR`
+  - Here, grammatical structures of your sentence(s) are identified. Each relationship describes how one word or phrase is connected to another in terms of grammatical structure and semantic meaning. This tab divides phrases into verb and noun phrases and assigns roles to each word or phrase.
+  Underneath the field with your text, you can find the detected language.
+
+- `JSON`
+  - Here, you can find a structured, machine-readable output of the entire text analysis in JSON format.
+
+In the text preview window seen on the first four tabs, you can hover over a word to see a small tooltip with the word's unified base and type.
+
+
+### 1.2. CSV File Analysis
+
+If you choose the `CSV file` path:
+
+1. Upload your CSV file containing the dataset. Remember that in this version, you'll see results for the first 100 records. Currently, the maximum supported file size is 10 MB.
+2. As your file is uploaded, select a column with a unique ID (step 1) and a column with text for analysis (step 2). If you need to review the original file, use the `Preview CSV` tab above. In Step 3, you can choose any columns from the original file that you wish to include in the results file.
+3. Next, select a predefined topical model or your own text model (if activated) and click the `Analyze` button to start.
+
+#### 1.2.1. CSV Analysis Results
+
+Once the analysis process is finished, you will see three buttons:
+
+- `Raw Data`
+  - It shows how your text is decomposed into its grammatical components and the relationships between different parts of it. It provides a clear and structured view of the raw data, facilitating deeper analysis and insight into the linguistic features of your text.
+
+- `Results`
+  - It shows your data processed and analyzed. You can find text features as an output of the activated model processing. At the top of the window, there are options to export the results in either CSV or JSON format, allowing for further analysis and data usage outside of the Smabbler Portal. It provides the high-level outcomes of your text analysis, showing how each record in your dataset has been processed and classified according to the selected model.
+
+- `Visualizations`
+  - Here you can view your classified data in pie and bar chart formats.
