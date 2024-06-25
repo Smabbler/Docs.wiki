@@ -81,11 +81,13 @@ You can check and send some requests using swagger interface by selecting endpoi
 
 Sample `/algorithm/versions` endpoint response:
 
-![api-docs-request-without-key](https://github.com/Smabbler/Docs/assets/171017870/b1fb7364-b881-449d-a522-1940c493fa71)
+![api-docs-request-without-key](https://github.com/Smabbler/Docs/assets/171017870/187d71ed-da7a-42ed-bea4-200e7dc126bf)
 
 You can find more details about API in the [API Guide](https://github.com/Smabbler/Docs/wiki/Api-guide).
 
 ### 1.4. QLab  <a id="qlab"></a>
+
+**! QLab is currently in research & development and is available in alpha stage (please click [here](https://www.smabbler.com/alpha) to get more info)!**
 
 Q-Lab is a powerful tool for creating custom language models for text labeling and classification in just a few simple steps.
 
