@@ -163,12 +163,11 @@ To get your API key go to _Account tab_. API key can be found in `API` section.
 
 If everything is OK, key status should be `Active` and key value can be viewed od copied using built-in buttons:
 
-![account-api-key](https://github.com/Smabbler/Docs/assets/171017870/4966b4d8-a32f-4e3a-846c-190ab2d6d622)
+![account-api-key](https://github.com/Smabbler/Docs/assets/171017870/31814111-8068-47d3-b50d-752f1c0987c5)
 
 If your subscription is not active key may be unavailable or not active:
 
-![account-api-key-inactive](https://github.com/Smabbler/Docs/assets/171017870/aa021748-5928-4601-b030-6ab374a71370)
-
+![account-api-key-inactive](https://github.com/Smabbler/Docs/assets/171017870/e95fa454-22d0-4469-be85-fee62b968193)
 
 ### 2.4. How to roll API Key? <a id="howToRollApiKey"></a>
 
