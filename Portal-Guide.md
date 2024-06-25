@@ -195,25 +195,26 @@ Please note that API key creation timestamp will also update, which can be used 
 
 Password change can be performed in authentication view. If you are logged in, please first logout and follow steps:
 
-- Click on the "LOG IN" button.
+- Click on the `LOG IN` button.
 
 ![image](https://github.com/Smabbler/PortalDocs/assets/171017870/51f7a172-3cba-4419-84ca-bbd59f4001e9)
-- Next, click on "Forgot your password?".
+
+- Next, click on `Forgot your password?`.
 
 ![image](https://github.com/Smabbler/PortalDocs/assets/171017870/e7eae940-6486-4b3b-ab89-f3ad569641b9)
 
-- Then, press "Reset my password".
+- Then, press `Reset my password`.
 
 ![image](https://github.com/Smabbler/PortalDocs/assets/171017870/5d90016a-e269-47f9-adb9-8c4e1065dce3)
 - You should receive an email with a reset code in 5 minutes.
 
 ![image](https://github.com/Smabbler/PortalDocs/assets/171017870/63d5b5b0-218c-40fa-91fa-94aee9a386c7)
 
-- Enter the code provided in the email into the "Code" field and then provide your new password. Click on "Change Password".
+- Enter the code provided in the email into the `Code` field and then provide your new password. Click on `Change Password`.
 
 ![image](https://github.com/Smabbler/PortalDocs/assets/171017870/c859999f-3d00-43b6-8dc5-9d4dad35792b)
 
-- You can now log in with your new password by clicking "Sign in".
+- You can now log in with your new password by clicking `Sign in`.
 
 ![image](https://github.com/Smabbler/PortalDocs/assets/171017870/84251867-6e38-4c84-addd-82dd1fc84bfa)
 
