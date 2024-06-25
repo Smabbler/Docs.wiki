@@ -45,7 +45,7 @@ Here, You can find informations such as:
 
 Text analysis can be done in _Analysis_ tab in two ways:
 
-- Single text analysis - page displayed by default after choosing _Analysis_ tab.  ([Or click here](https://beta.cloud.smabbler.com/user/analysis/text))
+- Single text analysis - page displayed by default after choosing _Analysis_ tab.  ([for beta stage click here](https://beta.cloud.smabbler.com/user/analysis/text))
 
 ![text-analysis](https://github.com/Smabbler/Docs/assets/171017870/5bd76033-ccd8-42e3-8bce-6f5224a21b94)
 
