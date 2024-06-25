@@ -193,10 +193,7 @@ Please note that API key creation timestamp will also update, which can be used 
 
 ### 2.4 How to change password? <a id="howToChangePassword"></a>
 
-Password change can be performed in authentication view. If you are logged in, please first logout. 
-
-To change password click `Log in` button in home page, and then in authentication view click `Forgot your password?` and follow password changing steps:
-
+Password change can be performed in authentication view. If you are logged in, please first logout and follow steps:
 
 - Click on the "LOG IN" button.
 
