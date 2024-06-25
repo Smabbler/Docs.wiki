@@ -85,11 +85,11 @@ Sample `/algorithm/versions` endpoint response:
 
 You can find more details about API in the [API Guide](https://github.com/Smabbler/Docs/wiki/Api-guide).
 
-### 1.4. Q-Lab  <a id="qlab"></a>
+### 1.4. _Q-Lab_  <a id="qlab"></a>
 
-**! Currently, Q-Lab is research & development feature available in alpha stage (please click [here](https://www.smabbler.com/alpha) to get more info) !**
+**! Currently, _Q-Lab_ is research & development feature available in alpha stage (please click [here](https://www.smabbler.com/alpha) to get more info) !**
 
-Q-Lab is a powerful tool for creating custom language models for text labeling and classification in just a few simple steps.
+_Q-Lab_ is a powerful tool for creating custom language models for text labeling and classification in just a few simple steps.
 
 To access, please select _Q-Lab_ in left side menu. ([Or click here](https://beta.cloud.smabbler.com/user/query))
 
@@ -121,9 +121,9 @@ To analyze single text please open _Analysis_ tab:
 
 ![text-analysis](https://github.com/Smabbler/Docs/assets/171017870/d3e4fa4a-c0f0-4e0f-8b45-7b1a7239dc7b)
 
-In _Step 1._ section select language model that will be used during analysis. You can choose between pre-defined and custom models.
+In `Step 1.` section select language model that will be used during analysis. You can choose between pre-defined and custom models.
 
-In _Step 2._ section type text to analyze. If you choose pre-defined model, there will be buttons with sample texts.
+In `Step 2.` section type text to analyze. If you choose pre-defined model, there will be buttons with sample texts.
 
 Next, click `Analyze` button and wait for results:
 
