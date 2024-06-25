@@ -177,17 +177,17 @@ Doing so will invalidate your current API key and create new one.
 
 To roll API key open _Account tab_, and then in _API_ section clik `ROLL API KEY` button:
 
-![account-api-key-roll](https://github.com/Smabbler/Docs/assets/171017870/3a40d690-91be-4f6c-b5c6-20d8df41b05d)
+![account-api-key-roll](https://github.com/Smabbler/Docs/assets/171017870/37ec92d1-986e-43d1-8ff0-a175404cd3de)
 
 After clicking, confirmation dialog will pop-up. If you are sure, please confirm key roll:
 
-![account-api-key-roll-dialog](https://github.com/Smabbler/Docs/assets/171017870/80199d8c-1e9b-4a3e-8e9d-d94d3a1ecea9)
+![account-api-key-roll-dialog](https://github.com/Smabbler/Docs/assets/171017870/744b582d-cc61-4575-90a9-0fc68b901679)
 
 After that, key status will change to `Pending` for few moments, to later new key become available:
 
-![account-api-key-roll-pending](https://github.com/Smabbler/Docs/assets/171017870/3fd7ff8d-9cb4-498a-859d-c3ed1e0a1a63)
+![account-api-key-roll-pending](https://github.com/Smabbler/Docs/assets/171017870/8108bdab-fdcf-419c-9ac7-b39a95ff5832)
 
-![account-api-key-roll-new-key](https://github.com/Smabbler/Docs/assets/171017870/ffa5c1ef-d6d1-4917-9016-801748ebe5cd)
+![account-api-key-roll-new-key](https://github.com/Smabbler/Docs/assets/171017870/88c0ddd8-9b84-4a11-aeea-bd26b69468f9)
 
 Please note that API key creation timestamp will also update, which can be used for key identification.
 
