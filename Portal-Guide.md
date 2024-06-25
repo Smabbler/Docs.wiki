@@ -49,7 +49,7 @@ Text analysis can be done in _Analysis_ tab in two ways:
 
 ![text-analysis](https://github.com/Smabbler/Docs/assets/171017870/5bd76033-ccd8-42e3-8bce-6f5224a21b94)
 
-- CSV text file analysis - click _CSV File_ from top bar sub menu after choosing _Analysis_ tab. ([Or click here](https://beta.cloud.smabbler.com/user/analysis/csv))
+- CSV text file analysis - click _CSV File_ from top bar sub menu after choosing _Analysis_ tab. ([for beta stage click here](https://beta.cloud.smabbler.com/user/analysis/csv))
 
 ![csv-analysis](https://github.com/Smabbler/Docs/assets/171017870/7be29f5b-fe90-49be-8517-ae8ca12263f8)
 
@@ -71,7 +71,7 @@ You can find more details about API in the [API Guide](https://github.com/Smabbl
 
 In the _API_ tab you can find API docs in standard Swagger UI:
 
-![api-docs](https://github.com/Smabbler/Docs/assets/171017870/8c231665-bf9a-4a38-89ab-732fdb49344c)
+![api-docs](https://github.com/Smabbler/Docs/assets/171017870/171b8760-138d-4d23-aea6-3e81c8f4c464)
 
 By default, when yours subscription is active and API key is available, swagger is configured to use your api key for authorization. You can observe that padlock icon is closed:
 
