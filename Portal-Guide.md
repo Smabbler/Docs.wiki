@@ -39,7 +39,7 @@ Here, You can find informations such as:
 - API - details about API Access - API url and API Key. 
   * If you suspect that your API key has been compromised, you should roll the key -> [How to roll API Key?](#howToRollApiKey)
 
-![account](https://github.com/Smabbler/Docs/assets/171017870/a590d90f-6ed5-4735-9968-f185a2cbae2c)
+![Account and API management](https://github.com/Smabbler/Docs/assets/171017870/0362f5c3-1d84-45c4-bfcd-68cd612b0de3)
 
 ### 1.2. Text analysis <a id="textAnalysis"></a>
 
