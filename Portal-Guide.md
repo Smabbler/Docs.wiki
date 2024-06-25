@@ -133,11 +133,11 @@ For more details and results explanation please look [Here](https://github.com/S
 
 ### 2.2. How to analyze CSV text file? <a id="howToAnalyseCsv"></a>
 
-To analyze CSV text file please open _Analysis_ tab and then, from top bar menu choose _CSV file_:
+To analyze CSV text file please open _Analysis_ tab and then, from top bar menu choose _CSV File_:
 
 ![csv-analysis](https://github.com/Smabbler/Docs/assets/171017870/3c34ad41-a463-4c07-8b7e-f033156107d0)
 
-To load file, click `BROWSE ...` button and select file, or just drop file in upload area using local file browser.
+To load file, click `BROWSE...` button and select file, or just drop file in upload area using local file browser.
 
 After uploading, select ID (`Step 1.`) and text (`Step 2.`) column in configurator. You can preview CSV file content by clicking `Preview csv` button.
 
