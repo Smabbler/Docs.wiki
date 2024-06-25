@@ -10,7 +10,7 @@ To get access please first create account [via AWS Marketplace](https://github.c
 
 ## Table of contents
 
-- [1. Functionalities](#functionalities)
+- [1. Portal functionalities](#functionalities)
   * [1.1. Account & API access management](#accountAndApiManagement)
   * [1.2. Text analysis](#textAnalysis)
   * [1.3. API docs](#apiDocs)
