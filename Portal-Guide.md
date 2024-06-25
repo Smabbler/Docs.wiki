@@ -176,3 +176,49 @@ Doing so will invalidate your current API key and create new one.
 
 To roll API key open _Account tab_, and then in _API_ section clik `ROLL API KEY` button:
 
+![account-api-key-roll](https://github.com/Smabbler/Docs/assets/171017870/3a40d690-91be-4f6c-b5c6-20d8df41b05d)
+
+After clicking, confirmation dialog will pop-up. If you are sure, please confirm key roll:
+
+![account-api-key-roll-dialog](https://github.com/Smabbler/Docs/assets/171017870/80199d8c-1e9b-4a3e-8e9d-d94d3a1ecea9)
+
+After that, key status will change to `Pending` for few moments, to later new key become available:
+
+![account-api-key-roll-pending](https://github.com/Smabbler/Docs/assets/171017870/3fd7ff8d-9cb4-498a-859d-c3ed1e0a1a63)
+
+![account-api-key-roll-new-key](https://github.com/Smabbler/Docs/assets/171017870/ffa5c1ef-d6d1-4917-9016-801748ebe5cd)
+
+Please note that API key creation timestamp will also update, which can be used for key identification.
+
+### 2.4 How to change password? <a id="howToChangePassword"></a>
+
+Password change can be performed in authentication view. If you are logged in, please first logout. 
+
+To change password click `Log in` button in home page, and then in authentication view click `Forgot your password?` and follow password changing steps:
+
+
+- Click on the "LOG IN" button.
+
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/51f7a172-3cba-4419-84ca-bbd59f4001e9)
+- Next, click on "Forgot your password?".
+
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/e7eae940-6486-4b3b-ab89-f3ad569641b9)
+
+- Then, press "Reset my password".
+
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/5d90016a-e269-47f9-adb9-8c4e1065dce3)
+- You should receive an email with a reset code in 5 minutes.
+
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/63d5b5b0-218c-40fa-91fa-94aee9a386c7)
+
+- Enter the code provided in the email into the "Code" field and then provide your new password. Click on "Change Password".
+
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/c859999f-3d00-43b6-8dc5-9d4dad35792b)
+
+- You can now log in with your new password by clicking "Sign in".
+
+![image](https://github.com/Smabbler/PortalDocs/assets/171017870/84251867-6e38-4c84-addd-82dd1fc84bfa)
+
+
+
+
