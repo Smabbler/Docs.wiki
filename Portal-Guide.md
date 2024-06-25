@@ -87,7 +87,7 @@ You can find more details about API in the [API Guide](https://github.com/Smabbl
 
 ### 1.4. Q-Lab  <a id="qlab"></a>
 
-**! Q-Lab is currently research & development feature which is available in alpha stage (please click [here](https://www.smabbler.com/alpha) to get more info)!**
+**! Currently, Q-Lab is research & development feature available in alpha stage (please click [here](https://www.smabbler.com/alpha) to get more info)!**
 
 Q-Lab is a powerful tool for creating custom language models for text labeling and classification in just a few simple steps.
 
