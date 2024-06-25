@@ -87,7 +87,7 @@ You can find more details about API in the [API Guide](https://github.com/Smabbl
 
 ### 1.4. Q-Lab  <a id="qlab"></a>
 
-**! Currently, Q-Lab is research & development feature available in alpha stage (please click [here](https://www.smabbler.com/alpha) to get more info)!**
+**! Currently, Q-Lab is research & development feature available in alpha stage (please click [here](https://www.smabbler.com/alpha) to get more info) !**
 
 Q-Lab is a powerful tool for creating custom language models for text labeling and classification in just a few simple steps.
 
@@ -99,8 +99,8 @@ At beginning you will see initial view:
 
 In initial view you can:
 
- - create new model by clicking _CREATE NEW MODEL_ button
- - disable initial view and show regular interface by clicking _Don't show this page anymore_ button
+ - create new model by clicking `CREATE NEW MODEL` button
+ - disable initial view and show regular interface by clicking `Don't show this page anymore` button
  - view quick guide in bottom section
 
 After choosing regular view you will see your's model list:
