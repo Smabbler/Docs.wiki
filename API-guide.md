@@ -52,9 +52,8 @@ If for any reason this is not an acceptable scenario for you, you may use anothe
 - Each user should have its own, dedicated API Key, which will be used to enable usage of API, and enforce limits, according to given Usage Plan.
 - At its form, API Key is a alphanumeric, user unique string.
 - Each request should contain header `x-api-key` with given key.
-![xapikey](https://github.com/Smabbler/Docs/assets/171017870/a9d61084-d024-49b9-ba9d-f2ef5be913ac)
 
-![image](https://github.com/Smabbler/PortalDocs/assets/171017870/2d71e35e-7b7d-45c1-9787-0a65c9bf4077)
+![xapikey](https://github.com/Smabbler/Docs/assets/171017870/a9d61084-d024-49b9-ba9d-f2ef5be913ac)
 
 **Important note**: _For the purpose of this guide, the presented examples show where to input the required values directly, at the point of use.
 However, in reality, for sensitive information, it is recommended to use the Variables mechanism and set the respective values as Secret, and then utilize these variables in the appropriate places.
