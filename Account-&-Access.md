@@ -7,8 +7,8 @@ To get started with Smabbler, first you need account. You will find here necessa
 ## Table of contents
 
 - [1. How to get access to Smabbler?](#howToGetAccess)
- * [1.1. How to get free early access to Smabbler?](#howToyGetFreeEarlyAccess)
- * [1.2. How to get paid regular access via AWS Marketplace product subscription?](#howToGetAwsMarketplaceAccess)
+  * [1.1. How to get free early access to Smabbler?](#howToyGetFreeEarlyAccess)
+  * [1.2. How to get paid regular access via AWS Marketplace product subscription?](#howToGetAwsMarketplaceAccess)
 ---
 
 ## 1. How to get access to Smabbler? <a id="howToGetAccess"></a>
