@@ -9,6 +9,7 @@ To get started with Smabbler, first you need account. You will find here necessa
 - [1. How to get access to Smabbler?](#howToGetAccess)
   * [1.1. How to get free early access to Smabbler?](#howToyGetFreeEarlyAccess)
   * [1.2. How to get paid regular access via AWS Marketplace product subscription?](#howToGetAwsMarketplaceAccess)
+- [2. How to upgrade early access to AWS Marketplace?](#howToUpgrade)
 ---
 
 ## 1. How to get access to Smabbler? <a id="howToGetAccess"></a>
@@ -72,11 +73,16 @@ You can get regular access with paid subscription via AWS Marketplace product su
 
 ---
 
-### 2. Upgrade user subscription type from Whitelist to AWS Marketplace
+## 2. How to upgrade early access to AWS Marketplace? <a id="howToUpgrade"></a>
 
 If you has been invited to check Smabbler as early bird (aka Whitelist subscription) you can upgrade your account to AWS Marketplace paid subscription.
 
-#### 2.1 Scenario 1: User is not logged into their account with a Whitelist subscription
+There are two scenarios possible:
+
+- [User not logged in portal account](#howToUpgradeNotLogged)
+- [User logged in portal](#howToUpgradeLogged)
+
+### 2.1 Scenario 1: User is not logged into their account with a Whitelist subscription <a id="howToUpgradeNotLogged"></a>
 - Open your web browser and navigate to our product page on AWS Marketplace: https://aws.amazon.com/marketplace/pp/prodview-deowi4tmwux72
 
 - On the product page "Auto-text-labeler | Beta", click "View purchase options" button.
@@ -114,7 +120,7 @@ If you has been invited to check Smabbler as early bird (aka Whitelist subscript
 
 ![image](https://github.com/Smabbler/PortalDocs/assets/171017870/150eea9a-b72c-48fd-8ec8-3ceb49760a69)
 
-#### 2.2 Scenario 2: User is logged into their account with a Whitelist subscription
+### 2.2 Scenario 2: User is logged into their account with a Whitelist subscription <a id="howToUpgradeLogged"></a>
 
 - Visit our product page on AWS Marketplace: https://aws.amazon.com/marketplace/pp/prodview-deowi4tmwux72
 
