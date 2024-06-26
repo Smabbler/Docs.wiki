@@ -85,7 +85,7 @@ There are two scenarios possible:
 - [User logged in portal](#howToUpgradeLogged)
 
 ### 2.1 Scenario 1: User is not logged into their account with a Whitelist subscription <a id="howToUpgradeNotLogged"></a>
-- Open your web browser and navigate to our product page on AWS Marketplace: https://aws.amazon.com/marketplace/pp/prodview-deowi4tmwux72
+- Open your web browser and navigate to our product page on AWS Marketplace: https://aws.amazon.com/marketplace/pp/prodview-slsrmfr7mpwuw
 
 - On the product page "Auto-text-labeler | Beta", click "View purchase options" button.
 
@@ -124,7 +124,7 @@ There are two scenarios possible:
 
 ### 2.2 Scenario 2: User is logged into their account with a Whitelist subscription <a id="howToUpgradeLogged"></a>
 
-- Visit our product page on AWS Marketplace: https://aws.amazon.com/marketplace/pp/prodview-deowi4tmwux72
+- Visit our product page on AWS Marketplace: https://aws.amazon.com/marketplace/pp/prodview-slsrmfr7mpwuw
 
 - On the product page "Auto-text-labeler | Beta", click "View purchase options" button.
 
