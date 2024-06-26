@@ -11,7 +11,7 @@ To get started with Smabbler, first you need account. You will find here necessa
   * [1.2. How to get paid regular access via AWS Marketplace product subscription?](#howToGetAwsMarketplaceAccess)
 - [2. How to upgrade early access to AWS Marketplace?](#howToUpgrade)
   * [2.1. How to upgrade when not logged in?](#howToUpgradeLNotLogged)
-  * [2.2. How to upgrade logged in?] (#howToUpgradeLogged)
+  * [2.2. How to upgrade logged in?](#howToUpgradeLogged)
 ---
 
 ## 1. How to get access to Smabbler? <a id="howToGetAccess"></a>
