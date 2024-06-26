@@ -6,9 +6,26 @@ To get started with Smabbler, first you need account. You will find here necessa
 
 ## Table of contents
 
+- [1. How to get access to Smabbler?](#howToGetAccess)
+ * [1.1. How to get free early access to Smabbler?](#howToyGetFreeEarlyAccess)
+ * [1.2. How to get paid regular access via AWS Marketplace product subscription?](#howToGetAwsMarketplaceAccess)
 ---
 
-## 1. Getting access via AWS Marketplace product subscription
+## 1. How to get access to Smabbler? <a id="howToGetAccess"></a>
+
+You can get access to Smabbler and create account in two ways:
+
+ - free early access - by invitation from Smabbler - [see how](#howToGetFreeAccess)
+ - paid regular access - by AWS Marketplace subscription - [see how](#howToGetAwsMarketplaceAccess)
+
+### 1.1. How to get free early access to Smabbler? <a id="howToyGetFreeEarlyAccess"></a>
+
+To get free early access please [join alpha testing](https://www.smabbler.com/alpha). Just tell us your e-mail and wait for contact from Smabbler :)
+
+![obraz](https://github.com/Smabbler/Docs/assets/171017870/53a119a0-fb2e-4843-bb2f-96095d9f5276)
+
+
+### 1.2. How to get paid regular access via AWS Marketplace product subscription? <a id="howToGetAwsMarketplaceAccess"></a>
 
 You can get regular access with paid subscription via AWS Marketplace product subscription:
 
