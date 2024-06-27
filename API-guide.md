@@ -10,7 +10,8 @@ Smabbler API is internet facing REST API allowing to analyze text using Smabbler
   * [1.1. API fundamentals](#apiOverview)
   * [1.2. API structure](#apiStructure)
   * [1.3. Analysis statuses](#analysisStatuses)
-  * [1.4. Langugage models](#languageModels)
+  * [1.4. Language models](#languageModels)
+  * [1.5. Limits and quotas](#limitsQuotas)
 ---
 
 ## 1. API Overview <a id="apiOverview"></a>
@@ -22,6 +23,8 @@ Smabbler API is internet facing REST API allowing to analyze text using Smabbler
 - Access to API is granted by API key, which is assigned to Smabbler Portal Account. For more details, click [here](https://github.com/Smabbler/Docs/wiki/Portal-Guide#howToGetApiKey).
 
 - Analysis can be done using one of pre-defined language models ([!link to models desc needed!](https://link.to/models)) or custom model built using Q-Lab ([See more info about Q-Lab](https://github.com/Smabbler/Docs/wiki/Q%E2%80%90Lab-Guide))
+
+- There are some API limits and quotas, which can be reviewed [here](#limitsQuotas)
 
 ### 1.2. API structure <a id="apiStructure"></a>
 
@@ -63,6 +66,10 @@ Language model used for analysis can be set during `/analyze/initialize` request
 
 - for _pre-defined_ model - use model name returned from `/versions` endpoint
 - for _custom_ model - use unique model ID, which can be copied from [Q-Lab Model list](https://github.com/Smabbler/Docs/wiki/Q%E2%80%90Lab-Guide#11-model-list-)
+
+### 1.5. Limits and quotas <a id="limitsQuotas"></a>
+
+---
 
 ## 2. How To?
 
