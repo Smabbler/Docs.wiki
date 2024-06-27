@@ -2,13 +2,18 @@
 
 QueryLab is a powerful tool for creating custom language models for text labeling and classification in just a few simple steps.
 
-### 1.1. Model List
+### 1.1. Model List <a id="modelList"></a>
 
 In this section, you will find a list of your private models, each with one of three statuses:
 
 - *Active*: The model is currently being used in analysis.
 - *Inactive*: The model is generated and ready to be used.
 - *Draft*: The model is not yet generated.
+
+Each language model is identified by unique `ID` field, which can be used for Smabbler API needs.
+
+![obraz](https://github.com/Smabbler/Docs/assets/171017870/a7b18179-bab5-448a-a086-8d850b9956de)
+
 
 ### 1.2. Creating a New Text Model
 
