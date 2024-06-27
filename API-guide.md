@@ -1,18 +1,26 @@
+# Smabbler SaaS API
+
+Smabbler SaaS API is, like the name suggests, internet facing API and associated infrastructure that allows the usage of the Smabbler Algorithm capabilities with ease, in well known, REST API format.
+
 ## 1. Initial info
 
 ### 1.1. About Smabbler SaaS API
 
-- Smabbler SaaS API is, like the name suggests, internet facing API and associated infrastructure that allows the usage of the Smabbler Algorithm capabilities with ease, in well known, REST API format.
+- Text analysis using Smabbler SaaS API can be done in asynchronous way, by sending separate REST requests for initializing analysis, and separate for results acquiring.
+
+- Access to API is granted by API key, which is assigned to Smabbler Portal Account. For more details, click [here](https://github.com/Smabbler/Docs/wiki/Portal-Guide#howToGetApiKey).
+
+- Analysis can be done using one of pre-defined language models ([!link to models desc needed!](https://link.to/models)) or custom model built using Q-Lab ([See more info about Q-Lab](https://github.com/Smabbler/Docs/wiki/Q%E2%80%90Lab-Guide)).
 
 ### 1.2. API Structure
 
-- 4 endpoints in two groups
-  - `/analyze`
-    - `/analyze/initialize`
-    - `/analyze/status`
-    - `/analyze/result`
-  - `/algorithm`
-    - `/algorithm/versions`
+Smabbler API contains 4 endpoints in two groups:
+  - _/analyze_
+    - `/analyze/initialize` - used to initialize text analysis
+    - `/analyze/status` - returns get status of text analysis
+    - `/analyze/result` - returns result of text analysis (if available)
+  - _/algorithm_
+    - `/algorithm/versions` - returns available pre-defined language models list
 
 ### 1.3. Statuses
 
