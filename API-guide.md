@@ -4,7 +4,7 @@ Smabbler SaaS API is, like the name suggests, internet facing API and associated
 
 ## 1. Initial info
 
-### 1.1. About Smabbler SaaS API
+### 1.1. API fundamentals
 
 - Text analysis using Smabbler SaaS API can be done in asynchronous way, by sending separate REST requests for initializing analysis, and separate for results acquiring.
 
@@ -12,17 +12,19 @@ Smabbler SaaS API is, like the name suggests, internet facing API and associated
 
 - Analysis can be done using one of pre-defined language models ([!link to models desc needed!](https://link.to/models)) or custom model built using Q-Lab ([See more info about Q-Lab](https://github.com/Smabbler/Docs/wiki/Q%E2%80%90Lab-Guide)).
 
-### 1.2. API Structure
+### 1.2. API structure
 
 Smabbler API contains 4 endpoints in two groups:
   - _/analyze_
-    - `/analyze/initialize` - used to initialize text analysis
-    - `/analyze/status` - returns get status of text analysis
-    - `/analyze/result` - returns result of text analysis (if available)
+    - `/analyze/initialize` - used to initialize text analysis. Returns unique `OperationId` analysis identifier.
+    - `/analyze/status` - returns get status of text analysis. Requires `OperationId` identifier as parameter. Click [here](#analysisStatuses) to view possible statuses.
+    - `/analyze/result` - returns result of text analysis (if available). Requires `OperationId` identifier as parameter.
   - _/algorithm_
     - `/algorithm/versions` - returns available pre-defined language models list
 
-### 1.3. Statuses
+Base API url can be found in [Smabbler Portal](https://github.com/Smabbler/Docs/wiki/Portal-Guide#11-account--api-access-management-).
+
+### 1.3. Analysis statuses <a id="analysisStatuses"></a>
 
 There are 5 valid analysis statuses:
 
