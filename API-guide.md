@@ -1,10 +1,10 @@
 # Smabbler SaaS API
 
-Smabbler SaaS API is, like the name suggests, internet facing API and associated infrastructure that allows the usage of the Smabbler Algorithm capabilities with ease, in well known, REST API format.
+Smabbler SaaS API is, like the name suggests, internet facing API and associated infrastructure that allows to analyze text using Smabbler with ease, in well known, REST API format.
 
-## 1. Initial info
+## 1. Basics <a id="basics"></a>
 
-### 1.1. API fundamentals
+### 1.1. API fundamentals <a id="apiFundamentals"></a>
 
 - Text analysis using Smabbler SaaS API can be done in asynchronous way, by sending separate REST requests for initializing analysis, and separate for results acquiring.
 
@@ -12,15 +12,17 @@ Smabbler SaaS API is, like the name suggests, internet facing API and associated
 
 - Analysis can be done using one of pre-defined language models ([!link to models desc needed!](https://link.to/models)) or custom model built using Q-Lab ([See more info about Q-Lab](https://github.com/Smabbler/Docs/wiki/Q%E2%80%90Lab-Guide)).
 
-### 1.2. API structure
+### 1.2. API structure <a id="apiStructure"></a>
+
+Swagger API docs can be found in [Smabbler Portal](https://github.com/Smabbler/Docs/wiki/Portal-Guide#apiDocs).
 
 Smabbler API contains 4 endpoints in two groups:
   - _/analyze_
-    - `/analyze/initialize` - used to initialize text analysis. Returns unique `OperationId` analysis identifier.
-    - `/analyze/status` - returns get status of text analysis. Requires `OperationId` identifier as parameter. Click [here](#analysisStatuses) to view possible statuses.
-    - `/analyze/result` - returns result of text analysis (if available). Requires `OperationId` identifier as parameter.
+    - `/analyze/initialize` (POST) - used to initialize text analysis. Requires analyzed text and language model identifier as parameter. Returns unique `OperationId` analysis identifier.
+    - `/analyze/status` (POST) - returns status of text analysis. Requires `OperationId` identifier as parameter. Click [here](#analysisStatuses) to view possible statuses.
+    - `/analyze/result` (POST) - returns result of text analysis (if available). Requires `OperationId` identifier as parameter.
   - _/algorithm_
-    - `/algorithm/versions` - returns available pre-defined language models list
+    - `/algorithm/versions` (GET) - returns available pre-defined language models list
 
 Base API url can be found in [Smabbler Portal](https://github.com/Smabbler/Docs/wiki/Portal-Guide#11-account--api-access-management-).
 
@@ -37,6 +39,19 @@ There are 5 valid analysis statuses:
 During normal operation, four (`initialized` | `assigned` | `processed` | `failed`) statuses are used to represent state of analysis.
 
 The `unknown` status is given only in case of most critical issues and usually requires contacting support.
+
+### 1.4. Language models
+
+The Smabbler API can be used to analyze text using a variety of language models, divided into two top-level groups:
+
+- _pre-defined_ - ready to use language models prepared by Smabbler. List of currently available language models can be obtained from `/algorithm/versions` endpoint
+
+- _custom_ - custom language models, tailored to specific needs. Can be built using [Q-lab](https://github.com/Smabbler/Docs/wiki/Q%E2%80%90Lab-Guide).
+
+Language model used for analysis can be set during `/analyze/initialize` request under `algorithmVersion` field. Possible value depends on model type:
+
+- for _pre-defined_ model - use model name returned from `/versions` endpoint
+- for _custom_ model - use unique model ID, which can be copied from [Q-Lab Model list](https://github.com/Smabbler/Docs/wiki/Q%E2%80%90Lab-Guide#11-model-list-)
 
 ## 2. How To?
 
