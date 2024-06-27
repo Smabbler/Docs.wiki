@@ -1,6 +1,6 @@
-# Smabbler SaaS API
+# Smabbler API
 
-Smabbler SaaS API is, like the name suggests, internet facing API and associated infrastructure that allows to analyze text using Smabbler with ease, in well known, REST API format.
+Smabbler API is internet facing REST API allowing to analyze text using Smabbler language models.
 
 ---
 
@@ -17,7 +17,7 @@ Smabbler SaaS API is, like the name suggests, internet facing API and associated
 
 ### 1.1. API fundamentals <a id="apiFundamentals"></a>
 
-- Text analysis using Smabbler SaaS API can be done in asynchronous way, by sending separate REST requests for initializing analysis, and separate for results acquiring.
+- Text analysis using Smabbler API can be done in asynchronous way, by sending separate REST requests for initializing analysis, and separate for results acquiring.
 
 - Access to API is granted by API key, which is assigned to Smabbler Portal Account. For more details, click [here](https://github.com/Smabbler/Docs/wiki/Portal-Guide#howToGetApiKey).
 
