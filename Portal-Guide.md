@@ -4,7 +4,7 @@ Smabbler Portal is main user interface for accessing and managing user account f
 
 Beta stage portal is available via web browser -> [Smabbler Beta Portal](https://beta.cloud.smabbler.com).
 
-To get access please first create account [via AWS Marketplace](https://github.com/Smabbler/Docs/wiki/Aws-first-registration-guide).
+Please see [this article](https://github.com/Smabbler/Docs/wiki/Account-&-Access#howToGetAccess) to see how to get access to Smabbler Portal.
 
 ---
 
