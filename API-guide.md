@@ -2,7 +2,18 @@
 
 Smabbler SaaS API is, like the name suggests, internet facing API and associated infrastructure that allows to analyze text using Smabbler with ease, in well known, REST API format.
 
-## 1. Basics <a id="basics"></a>
+---
+
+## Table of contents
+
+- [1. API Overview](#apiOverview)
+  * [1.1. API fundamentals](#apiOverview)
+  * [1.2. API structure](#apiStructure)
+  * [1.3. Analysis statuses](#analysisStatuses)
+  * [1.4. Langugage models](#languageModels)
+---
+
+## 1. API Overview <a id="apiOverview"></a>
 
 ### 1.1. API fundamentals <a id="apiFundamentals"></a>
 
@@ -10,7 +21,7 @@ Smabbler SaaS API is, like the name suggests, internet facing API and associated
 
 - Access to API is granted by API key, which is assigned to Smabbler Portal Account. For more details, click [here](https://github.com/Smabbler/Docs/wiki/Portal-Guide#howToGetApiKey).
 
-- Analysis can be done using one of pre-defined language models ([!link to models desc needed!](https://link.to/models)) or custom model built using Q-Lab ([See more info about Q-Lab](https://github.com/Smabbler/Docs/wiki/Q%E2%80%90Lab-Guide)).
+- Analysis can be done using one of pre-defined language models ([!link to models desc needed!](https://link.to/models)) or custom model built using Q-Lab ([See more info about Q-Lab](https://github.com/Smabbler/Docs/wiki/Q%E2%80%90Lab-Guide))
 
 ### 1.2. API structure <a id="apiStructure"></a>
 
@@ -40,7 +51,7 @@ During normal operation, four (`initialized` | `assigned` | `processed` | `faile
 
 The `unknown` status is given only in case of most critical issues and usually requires contacting support.
 
-### 1.4. Language models
+### 1.4. Language models <a id="languageModels"></a>
 
 The Smabbler API can be used to analyze text using a variety of language models, divided into two top-level groups:
 
