@@ -6,13 +6,19 @@ Smabbler API is internet facing REST API allowing to analyze text using Smabbler
 
 ## Table of contents
 
-- [1. API Overview](#apiOverview)
+* [1. API Overview](#apiOverview)
   * [1.1. API fundamentals](#apiOverview)
   * [1.2. API endpoints](#apiEndpoints)
   * [1.3. API key](#apiKey)
   * [1.4. Analysis statuses](#analysisStatuses)
   * [1.5. Language models](#languageModels)
   * [1.6. Limits and quotas](#limitsQuotas)
+* [2. API typical use)(#apiTypicalUse)
+  * [2.1. Prerequisites)(#apiTypicalUsePrerequisites)
+  * [2.2. Typical use example](#apiTypicalUseExample)
+    * [2.2.1. Initialize analysis](#apiTypicalUseExampleInitialize)
+    * [2.2.2. Check analysis status](#apiTypicalUseExampleStatus)
+    * [2.2.3. Fetch analysis results](#apiTypicalUseExampleResults)
 ---
 
 ## 1. API Overview <a id="apiOverview"></a>
@@ -104,208 +110,62 @@ Learn more about free and regular access type [here](https://github.com/Smabbler
 
 ---
 
-## 2. How To?
+## 2. API typical use <a id="apiTypicalUse"></a>
 
-### 2.1. Assumptions
+In this section you will find typical API use example. We will analyze `Power is not passing.` text using `productnoise` model.
 
-- That tool of choice used to send requests to API is already configured and in place.
-- Whole use-case will be made using Postman, with Postman collection version of API definition.
-- Important note: Starting from version 10.14, Postman has begun the process of discontinuing support for collections for Scratch Pad mode, that is, for not logged-in (offline) users.
-For new installations, Scratch Pad will no longer be available, and for existing ones, it will be deprecated on August 16, 2023. To continue using collections, it will be necessary to use Postman in logged-in (online) mode.
-If for any reason this is not an acceptable scenario for you, you may use another API client, such as Insomnia - all described steps will be analogous.
+### 2.1. Prerequisites <a id="apiTypicalUsePrerequisites"></a>
 
-### 2.2. Initial steps
+To use API you will need:
 
-- Any tool to handle http requests
-- Ensure that you received:
-  - `Username`
-  - `Password`
-  - `API Key`
-  - `API definition`
+- active API key (see more about API key [here](#apiKey)). Key value must be sent in every request in `x-api-key` header value.
+- REST API / HTTP client. For example purposes we will use Swagger embedded in [Smabbler Portal](https://github.com/Smabbler/Docs/wiki/Portal-Guide#apiDocs) but you can use any other client like [Postman](https://www.postman.com/), [Insomnia](https://insomnia.rest/), [curl](https://curl.se/), etc.
 
-### 2.3. API Key
+### 2.2 Typical use example <a id="apiTypicalUseExample"></a>
 
-- Each user should have its own, dedicated API Key, which will be used to enable usage of API, and enforce limits, according to given Usage Plan.
-- At its form, API Key is a alphanumeric, user unique string.
-- Each request should contain header `x-api-key` with given key.
+For example purposes Swagger embedded in [Smabbler Portal](https://github.com/Smabbler/Docs/wiki/Portal-Guide#apiDocs) will be used as API client.
 
-![xapikey](https://github.com/Smabbler/Docs/assets/171017870/a9d61084-d024-49b9-ba9d-f2ef5be913ac)
+#### 2.2.1. Initialize analysis <a id="apiTypicalUseExampleInitialize"></a>
 
-**Important note**: _For the purpose of this guide, the presented examples show where to input the required values directly, at the point of use.
-However, in reality, for sensitive information, it is recommended to use the Variables mechanism and set the respective values as Secret, and then utilize these variables in the appropriate places.
-Values such as the ApiKey, for instance, should be protected in this manner._
+Each analysis in Smabbler API must start with `/analyze/initialize` POST request. This request will initialize analysis in Smabbler API system. 
 
-![image](https://github.com/Smabbler/PortalDocs/assets/171017870/f3904d72-c99d-43ba-b3c4-2adf585115fb)
-![image](https://github.com/Smabbler/PortalDocs/assets/171017870/91d6ea6f-5c4a-4427-bf7a-fc4d2cdfd419)
+There should be following parameters in JSON request body:
 
-### 2.4. Steps
+- `algorithmVersion` - language model identifier used to analyze (see more about language models [here](#languageModels)). For example purposes set value to `productnoise`
+- `text` - text to analyze. For example purposes set value to `Power is not passing.`.
 
-#### 2.4.1. Prepare to handle given requests (requests body are visible in smabbler api tab):
+![obraz](https://github.com/Smabbler/Docs/assets/171017870/6e8b3483-9588-427c-bfdd-4c70a7b4027d)
 
-```
-  - /analyze
-    - /analyze/initialize (POST)
-    - /analyze/status     (POST)
-    - /analyze/result     (POST)
-  - /algorithm
-    - /algorithm/versions (GET)
-```
+Send request and wait for response:
 
-#### 2.4.2. Initialize analysis by sending request to `/analyze/initialize` with:
+![obraz](https://github.com/Smabbler/Docs/assets/171017870/937bbfdc-0d0f-416e-b973-d325eadc7ed7)
 
-- Valid `algorithmVersion` (which could be obtained from `/algorithm/versions` endpoint) 
-- And `text` which is what you would like to analyze
-- Example request body:
-```
-{
-  "algorithmVersion": "devices",
-  "text": "Dear [Name of Customer Support Representative], I am writing this email to express my disappointment and frustration with the AGD equipment that I recently purchased from your company."
-}
-```
-- As a response, json with `operationId` will be given, in a form of:
-```
-{
-    "operationId": "987654aa-123b-44dd-c567-1234567890"
-}
-```
-- Save it for future processing
+At this stage, analysis was initialized by Smabbler system. Request result cotains `operationId` field which is unique analysis identifier. This identifier is needed for analysis status checks and / or analysis results gathering.
 
-#### 2.4.3. (Optional) Fetch status of analysis by sending `/analyze/initialize` result to `/analyze/status` endpoint
+### 2.2.2. Check analysis status <a id="apiTypicalUseExampleStatus"></a>
 
-- Example request body:
-```
-{
-    "operationId": "987654aa-123b-44dd-c567-1234567890"
-}
-```
+After initializing analysis you can check its status. You will need `operationId` identifier from previous step (`/analysis/initialize` request response).
 
-- Typical response looks like follows:
-```
-{
-    "operationId": "987654aa-123b-44dd-c567-1234567890",
-    "status": "processed",
-    "message": "Analyze was processed and results are waiting on fetch by limited period of time"
-}
-```
+To check analysis status send `/analyze/status` POST request with `operationId` identifier set in JSON body:
 
-#### 2.4.4. Fetch result and associated status of analysis by sending `/analyze/initialize` result to `/analyze/result` endpoint
-- Example request body:
-```
-{
-    "operationId": "987654aa-123b-44dd-c567-1234567890",
-    "status": "processed",
-    "message": "Analyze result is ready and could be found under 'result'",
-    "result": {
-        "Id": "1688457241607",
-        "Items": [
-            {
-                "IsEmpty": false,
-                "Group": "cr",
-                "Field": "cr",
-                "OriginId": "S_0",
-                "Text": "Water pump failed due to blown capacitor. Capacitor was replaced and unit restarted to then find pump bearings heavily worn.",
-                "PartText": "-",
-                "Model": "@topic",
-                "Category": "#replacement",
-                "Result": "*invalid item replacement",
-                "Object": "capacitor",
-                "MatchA": "capacitor",
-                "CategoryMatchA": null,
-                "BaseMatchA": "capacitor",
-                "AttributeValueA": null,
-                "MatchB": "replacement",
-                "CategoryMatchB": "-",
-                "BaseMatchB": "replacement",
-                "AttributeValueB": "-",
-                "Cells": [...]
-            },        
-            {
-                "IsEmpty": false,
-                "Group": "cr",
-                "Field": "cr",
-                "OriginId": "S_0",
-                "Text": "Water pump failed due to blown capacitor. Capacitor was replaced and unit restarted to then find pump bearings heavily worn.",
-                "PartText": "-",
-                "Model": "@product issue",
-                "Category": "#burst / burned out",
-                "Result": "blown capacitor",
-                "Object": "capacitor",
-                "MatchA": "capacitor",
-                "CategoryMatchA": null,
-                "BaseMatchA": "capacitor",
-                "AttributeValueA": null,
-                "MatchB": ".blow",
-                "CategoryMatchB": "-",
-                "BaseMatchB": "blown",
-                "AttributeValueB": "-",
-                "Cells": [...]
-            },
-            {
-                "IsEmpty": false,
-                "Group": "cr",
-                "Field": "cr",
-                "OriginId": "S_0",
-                "Text": "Water pump failed due to blown capacitor. Capacitor was replaced and unit restarted to then find pump bearings heavily worn.",
-                "PartText": "-",
-                "Model": "@product issue",
-                "Category": "#mechanical failure",
-                "Result": ".deterioration",
-                "Object": "pump bearing",
-                "MatchA": "bearing",
-                "CategoryMatchA": null,
-                "BaseMatchA": "pump bearings",
-                "AttributeValueA": null,
-                "MatchB": ".deterioration",
-                "CategoryMatchB": "-",
-                "BaseMatchB": "worn",
-                "AttributeValueB": "-",
-                "Cells": [...]
-            },
-            {
-                "IsEmpty": false,
-                "Group": "cr",
-                "Field": "cr",
-                "OriginId": "S_0",
-                "Text": "Water pump failed due to blown capacitor. Capacitor was replaced and unit restarted to then find pump bearings heavily worn.",
-                "PartText": "-",
-                "Model": "@devices",
-                "Category": "#pumps",
-                "Result": "water pump",
-                "Object": "water pump",
-                "MatchA": "water pump",
-                "CategoryMatchA": null,
-                "BaseMatchA": "water pump",
-                "AttributeValueA": null,
-                "MatchB": "-",
-                "CategoryMatchB": "-",
-                "BaseMatchB": "-",
-                "AttributeValueB": "-",
-                "Cells": [...]
-            },
-            {
-                "IsEmpty": false,
-                "Group": "cr",
-                "Field": "cr",
-                "OriginId": "S_0",
-                "Text": "Water pump failed due to blown capacitor. Capacitor was replaced and unit restarted to then find pump bearings heavily worn.",
-                "PartText": "-",
-                "Model": "@devices",
-                "Category": "#condenser",
-                "Result": "capacitor",
-                "Object": "capacitor",
-                "MatchA": "capacitor",
-                "CategoryMatchA": null,
-                "BaseMatchA": "capacitor",
-                "AttributeValueA": null,
-                "MatchB": "-",
-                "CategoryMatchB": "-",
-                "BaseMatchB": "-",
-                "AttributeValueB": "-",
-                "Cells": [...]
-            },
-            ...
-        ],
-    ...
-    }
-}
-```
+![obraz](https://github.com/Smabbler/Docs/assets/171017870/d52edcda-a9fb-44b8-abaf-d066fb1c4044)
+
+Send request and wait for response:
+
+![obraz](https://github.com/Smabbler/Docs/assets/171017870/8e575db4-4912-4882-a662-48a836426f37)
+
+Observe `status` field in response (see [Analysis statuses docs](#analysisStatuses) for more about statuses). In our example analysis is in `processed` status and we can acquire results.
+
+#### 2.2.3. Fetch analysis results <a id="apiTypicalUseExampleResults"></a>
+
+If analysis has been completed and status is `processed` you can fetch analysis results. You will need operationId identifier from previous step (/analysis/initialize request response).
+
+To fetch results send `/analyze/result` POST request with `operationId` identifier set in JSON body:
+
+![obraz](https://github.com/Smabbler/Docs/assets/171017870/9e910786-0e4e-4559-82ab-f61e5603a850)
+
+Send request and wait for response:
+
+![obraz](https://github.com/Smabbler/Docs/assets/171017870/1a3efd33-4624-44ba-b0c1-7720b574c0f1)
+
+Analysis results can be found in `result` field of JSON response body. Click [!here! docs needed](https://link.to/result/docs) to view results structure docs.
