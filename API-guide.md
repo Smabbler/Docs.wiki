@@ -8,25 +8,26 @@ Smabbler API is internet facing REST API allowing to analyze text using Smabbler
 
 - [1. API Overview](#apiOverview)
   * [1.1. API fundamentals](#apiOverview)
-  * [1.2. API structure](#apiStructure)
-  * [1.3. Analysis statuses](#analysisStatuses)
-  * [1.4. Language models](#languageModels)
-  * [1.5. Limits and quotas](#limitsQuotas)
+  * [1.2. API endpoints](#apiEndpoints)
+  * [1.3. API key](#apiKey)
+  * [1.4. Analysis statuses](#analysisStatuses)
+  * [1.5. Language models](#languageModels)
+  * [1.6. Limits and quotas](#limitsQuotas)
 ---
 
 ## 1. API Overview <a id="apiOverview"></a>
 
 ### 1.1. API fundamentals <a id="apiFundamentals"></a>
 
-- Text analysis using Smabbler API can be done in asynchronous way, by sending separate REST requests for initializing analysis, and separate for results acquiring.
+- Text analysis using Smabbler API can be done in asynchronous way, by sending separate REST requests for initializing analysis, and separate for results acquiring
 
-- Access to API is granted by API key, which is assigned to Smabbler Portal Account. For more details, click [here](https://github.com/Smabbler/Docs/wiki/Portal-Guide#howToGetApiKey).
+- Access to API is granted by API key, which is assigned to Smabbler Portal Account. More details can be found in [API key](#apiKey) section
 
 - Analysis can be done using one of pre-defined language models ([!link to models desc needed!](https://link.to/models)) or custom model built using Q-Lab ([See more info about Q-Lab](https://github.com/Smabbler/Docs/wiki/Q%E2%80%90Lab-Guide))
 
 - There are some API limits and quotas, which can be reviewed [here](#limitsQuotas)
 
-### 1.2. API structure <a id="apiStructure"></a>
+### 1.2. API endpoints <a id="apiEndpoints"></a>
 
 Swagger API docs can be found in [Smabbler Portal](https://github.com/Smabbler/Docs/wiki/Portal-Guide#apiDocs).
 
@@ -40,7 +41,21 @@ Smabbler API contains 4 endpoints in two groups:
 
 Base API url can be found in [Smabbler Portal](https://github.com/Smabbler/Docs/wiki/Portal-Guide#11-account--api-access-management-).
 
-### 1.3. Analysis statuses <a id="analysisStatuses"></a>
+### 1.3. API key <a id="apiKey"></a>
+
+Access to Smabbler API is granted by API Key. Each request must have api key value set as `x-api-key` header value.
+
+API key is assigned to Smabbler account and can be found in [Smabbler Portal](https://github.com/Smabbler/Docs/wiki/Portal-Guide#howToGetApiKey).
+
+Please note that the API key is secret and must be treated appropriately to minimize the risk of leakage.
+However, if you suspect that your API key has been compromised, you can roll your API key. Key roll will invalidate current one and generate new key value. API Key roll can be done in [Smabbler Portal](https://github.com/Smabbler/Docs/wiki/Portal-Guide#howToRollApiKey).
+
+By default, key has infinity lifetime. API key can be disabled in two cases:
+
+- if key has been rolled
+- if account subscription was expired or ended
+
+### 1.4. Analysis statuses <a id="analysisStatuses"></a>
 
 There are 5 valid analysis statuses:
 
@@ -54,7 +69,7 @@ During normal operation, four (`initialized` | `assigned` | `processed` | `faile
 
 The `unknown` status is given only in case of most critical issues and usually requires contacting support.
 
-### 1.4. Language models <a id="languageModels"></a>
+### 1.5. Language models <a id="languageModels"></a>
 
 The Smabbler API can be used to analyze text using a variety of language models, divided into two top-level groups:
 
@@ -67,7 +82,7 @@ Language model used for analysis can be set during `/analyze/initialize` request
 - for _pre-defined_ model - use model name returned from `/versions` endpoint
 - for _custom_ model - use unique model ID, which can be copied from [Q-Lab Model list](https://github.com/Smabbler/Docs/wiki/Q%E2%80%90Lab-Guide#11-model-list-)
 
-### 1.5. Limits and quotas <a id="limitsQuotas"></a>
+### 1.6. Limits and quotas <a id="limitsQuotas"></a>
 
 ---
 
