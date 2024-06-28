@@ -19,6 +19,8 @@ Smabbler API is internet facing REST API allowing to analyze text using Smabbler
 
 ### 1.1. API fundamentals <a id="apiFundamentals"></a>
 
+- Each text analysis in Smabbler API is separate unit, which is identified by uniqe `OperationId`. Currently, API supports only single text analysis per operation / request
+
 - Text analysis using Smabbler API can be done in asynchronous way, by sending separate REST requests for initializing analysis, and separate for results acquiring
 
 - Access to API is granted by API key, which is assigned to Smabbler Portal Account. More details can be found in [API key](#apiKey) section
@@ -83,6 +85,20 @@ Language model used for analysis can be set during `/analyze/initialize` request
 - for _custom_ model - use unique model ID, which can be copied from [Q-Lab Model list](https://github.com/Smabbler/Docs/wiki/Q%E2%80%90Lab-Guide#11-model-list-)
 
 ### 1.6. Limits and quotas <a id="limitsQuotas"></a>
+
+There are following limits and quotas for API usage, depending on access (API key) type:
+
+- for free early access:
+  * max 10 requests per second
+  * max 1 concurrent request
+  * max 100000 requests per month
+
+- for paid regular access:
+  * max 10 requests per second
+  * max 1 concurrent request
+  * max 100000 requests per month
+
+Learn more about free and regular access type [here](https://github.com/Smabbler/Docs/wiki/Account-&-Access#1-how-to-get-access-to-smabbler-).
 
 ---
 
