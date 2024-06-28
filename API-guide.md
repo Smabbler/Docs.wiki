@@ -92,11 +92,13 @@ There are following limits and quotas for API usage, depending on access (API ke
   * max 10 requests per second
   * max 1 concurrent request
   * max 100000 requests per month
+  * max analyzed text length (sent in `/analyze/initialize` request) - 4000 characters
 
 - for paid regular access:
   * max 10 requests per second
   * max 1 concurrent request
   * max 100000 requests per month
+  * max analyzed text length (sent in `/analyze/initialize` request) - 4000 characters
 
 Learn more about free and regular access type [here](https://github.com/Smabbler/Docs/wiki/Account-&-Access#1-how-to-get-access-to-smabbler-).
 
