@@ -13,6 +13,7 @@ Smabbler API is internet facing REST API allowing to analyze text using Smabbler
   * [1.4. Analysis statuses](#analysisStatuses)
   * [1.5. Language models](#languageModels)
   * [1.6. Limits and quotas](#limitsQuotas)
+  * [1.7. API billing](#apiBilling)
 * [2. API typical use](#apiTypicalUse)
   * [2.1. Prerequisites](#apiTypicalUsePrerequisites)
   * [2.2. Typical use example](#apiTypicalUseExample)
@@ -107,6 +108,15 @@ There are following limits and quotas for API usage, depending on access (API ke
   * max analyzed text length (sent in `/analyze/initialize` request) - 4000 characters
 
 Learn more about free and regular access type [here](https://github.com/Smabbler/Docs/wiki/Account-&-Access#1-how-to-get-access-to-smabbler-).
+
+### 1.7. API billing<a id="apiBilling"></a>
+
+Currently API billing depends on API key (subscription type):
+
+- for free early access - API usage is free
+- for paid regular access - API usage costs as defined in [AWS Marketplace product](https://aws.amazon.com/marketplace/pp/prodview-slsrmfr7mpwuw).
+
+Click [here](https://github.com/Smabbler/Docs/wiki/Account-&-Access#howToGetAccess) to learn more about Smabbler access types.
 
 ---
 
