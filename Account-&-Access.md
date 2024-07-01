@@ -23,7 +23,7 @@ You can get access to Smabbler and create an account in two ways:
 
 ### 1.1. How to get free early access to Smabbler? <a id="howToyGetFreeEarlyAccess"></a>
 
-To get free early access please [join alpha testing](https://www.smabbler.com/alpha). Just provide us your e-mail and wait for contact from Smabbler :)
+To get free early access please [join alpha testing](https://www.smabbler.com/alpha). Just provide us with your email and wait for Smabbler to contact you :)
 
 ![obraz](https://github.com/Smabbler/Docs/assets/171017870/53a119a0-fb2e-4843-bb2f-96095d9f5276)
 
