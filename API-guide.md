@@ -26,15 +26,15 @@ Smabbler API is internet facing REST API allowing to analyze text using Smabbler
 
 ### 1.1. API fundamentals <a id="apiFundamentals"></a>
 
-- Each text analysis in Smabbler API is separate unit, which is identified by uniqe `OperationId`. Currently, API supports only single text analysis per operation / request
+- Each text analysis in Smabbler API is a separate unit, which is identified by unique `OperationId`. Currently, API supports only single text analysis per operation / request.
 
-- Text analysis using Smabbler API can be done in asynchronous way, by sending separate REST requests for initializing analysis, and separate for results acquiring
+- Text analysis using Smabbler API can be done in asynchronous way, by sending separate REST requests for initializing analysis, and separate for results acquiring.
 
-- Access to API is granted by API key, which is assigned to Smabbler Portal Account. More details can be found in [API key](#apiKey) section
+- Access to API is granted by API key, which is assigned to Smabbler Portal Account. More details can be found in [API key](#apiKey) section.
 
-- Analysis can be done using one of pre-defined language models ([!link to models desc needed!](https://link.to/models)) or custom model built using Q-Lab ([See more info about Q-Lab](https://github.com/Smabbler/Docs/wiki/Q%E2%80%90Lab-Guide))
+- Analysis can be done using one of pre-defined language models ([!link to models desc needed!](https://link.to/models)) or custom model built using Q-Lab ([See more info about Q-Lab](https://github.com/Smabbler/Docs/wiki/Q%E2%80%90Lab-Guide)).
 
-- There are some API limits and quotas, which can be reviewed [here](#limitsQuotas)
+- There are some API limits and quotas, which can be reviewed [here](#limitsQuotas).
 
 ### 1.2. API endpoints <a id="apiEndpoints"></a>
 
@@ -42,7 +42,7 @@ Swagger API docs can be found in [Smabbler Portal](https://github.com/Smabbler/D
 
 Smabbler API contains 4 endpoints in two groups:
   - _/analyze_
-    - `/analyze/initialize` (POST) - used to initialize text analysis. Requires analyzed text and language model identifier as parameter. Returns unique `OperationId` analysis identifier.
+    - `/analyze/initialize` (POST) - used to initialize text analysis. Requires analyzed text and language model identifier as parameter. Returns a unique `OperationId` analysis identifier.
     - `/analyze/status` (POST) - returns status of text analysis. Requires `OperationId` identifier as parameter. Click [here](#analysisStatuses) to view possible statuses.
     - `/analyze/result` (POST) - returns result of text analysis (if available). Requires `OperationId` identifier as parameter.
   - _/algorithm_
@@ -52,17 +52,17 @@ Base API url can be found in [Smabbler Portal](https://github.com/Smabbler/Docs/
 
 ### 1.3. API key <a id="apiKey"></a>
 
-Access to Smabbler API is granted by API Key. Each request must have api key value set as `x-api-key` header value.
+Access to Smabbler API is granted by API Key. Each request must have an API key value set as `x-api-key` header value.
 
 API key is assigned to Smabbler account and can be found in [Smabbler Portal](https://github.com/Smabbler/Docs/wiki/Portal-Guide#howToGetApiKey).
 
 Please note that the API key is secret and must be treated appropriately to minimize the risk of leakage.
-However, if you suspect that your API key has been compromised, you can roll your API key. Key roll will invalidate current one and generate new key value. API Key roll can be done in [Smabbler Portal](https://github.com/Smabbler/Docs/wiki/Portal-Guide#howToRollApiKey).
+However, if you suspect that your API key has been compromised, you can roll your API key. Key roll will invalidate the current one and generate new key value. API Key roll can be done in [Smabbler Portal](https://github.com/Smabbler/Docs/wiki/Portal-Guide#howToRollApiKey).
 
-By default, key has infinity lifetime. API key can be disabled in two cases:
+By default, API key has an infinite lifetime. It can be disabled in two cases:
 
-- if key has been rolled
-- if account subscription was expired or ended
+- if the key has been rolled
+- if the account subscription has expired or ended
 
 ### 1.4. Analysis statuses <a id="analysisStatuses"></a>
 
@@ -74,7 +74,7 @@ There are 5 valid analysis statuses:
 - `failed`     -> analysis failed due to reason mentioned in _message_ part of response
 - `unknown`    -> status of analysis is unknown.
 
-During normal operation, four (`initialized` | `assigned` | `processed` | `failed`) statuses are used to represent state of analysis.
+During normal operation, four (`initialized` | `assigned` | `processed` | `failed`) statuses are used to represent a state of analysis.
 
 The `unknown` status is given only in case of most critical issues and usually requires contacting support.
 
@@ -88,7 +88,7 @@ The Smabbler API can be used to analyze text using a variety of language models,
 
 Language model used for analysis can be set during `/analyze/initialize` request under `algorithmVersion` field. Possible value depends on model type:
 
-- for _pre-defined_ model - use model name returned from `/versions` endpoint
+- for _pre-defined_ models - use model name returned from `/versions` endpoint
 - for _custom_ model - use unique model ID, which can be copied from [Q-Lab Model list](https://github.com/Smabbler/Docs/wiki/Q%E2%80%90Lab-Guide#11-model-list-)
 
 ### 1.6. Limits and quotas <a id="limitsQuotas"></a>
@@ -150,11 +150,11 @@ Send request and wait for response:
 
 ![obraz](https://github.com/Smabbler/Docs/assets/171017870/937bbfdc-0d0f-416e-b973-d325eadc7ed7)
 
-At this stage, analysis was initialized by Smabbler system. Request result cotains `operationId` field which is unique analysis identifier. This identifier is needed for analysis status checks and / or analysis results gathering.
+At this stage, analysis was initialized by Smabbler system. Request result contains `operationId` field which is a unique analysis identifier. This identifier is needed for analysis status checks and / or analysis results gathering.
 
 ### 2.2.2. Check analysis status <a id="apiTypicalUseExampleStatus"></a>
 
-After initializing analysis you can check its status. You will need `operationId` identifier from previous step (`/analysis/initialize` request response).
+After initializing analysis you can check its status. You will need an `operationId` identifier from the previous step (`/analysis/initialize` request response).
 
 To check analysis status send `/analyze/status` POST request with `operationId` identifier set in JSON body:
 
@@ -168,7 +168,7 @@ Observe `status` field in response (see [Analysis statuses docs](#analysisStatus
 
 #### 2.2.3. Fetch analysis results <a id="apiTypicalUseExampleResults"></a>
 
-If analysis has been completed and status is `processed` you can fetch analysis results. You will need operationId identifier from previous step (/analysis/initialize request response).
+If analysis has been completed and status is `processed` you can fetch analysis results. You will need an operationId identifier from the previous step (/analysis/initialize request response).
 
 To fetch results send `/analyze/result` POST request with `operationId` identifier set in JSON body:
 
