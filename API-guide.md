@@ -31,9 +31,9 @@ Smabbler API is an internet-facing REST API that allows you to analyze text usin
 
 - Text analysis using the Smabbler API is done asynchronously, by sending separate REST requests for initializing the analysis and acquiring the results separately.
 
-- Access to the API is granted via an API key, which is assigned to a Smabbler Portal Account. More details can be found in [API key](#apiKey) section.
+- Access to the API is granted via an API key, which is assigned to a Smabbler Portal Account. More details can be found in the [API key](#apiKey) section.
 
-- Analysis can be done using one of the pre-defined language models ([!link to models desc needed!](https://link.to/models)) or a custom model built using Q-Lab ([See more info about Q-Lab](https://github.com/Smabbler/Docs/wiki/Q%E2%80%90Lab-Guide)).
+- The analysis can be done using one of the pre-defined language models ([!link to models desc needed!](https://link.to/models)) or a custom model built using Q-Lab ([see more info about Q-Lab](https://github.com/Smabbler/Docs/wiki/Q%E2%80%90Lab-Guide)).
 
 - There are certain API limits and quotas, which can be reviewed [here](#limitsQuotas).
 
@@ -109,7 +109,7 @@ There are the following limits and quotas for API usage, depending on the access
   * max 100000 requests per month
   * max analyzed text length (sent in the `/analyze/initialize` request) - 4000 characters
 
-Learn more about free and regular access type [here](https://github.com/Smabbler/Docs/wiki/Account-&-Access#1-how-to-get-access-to-smabbler-).
+Learn more about the free and regular access types [here](https://github.com/Smabbler/Docs/wiki/Account-&-Access#1-how-to-get-access-to-smabbler-).
 
 ### 1.7. API billing<a id="apiBilling"></a>
 
@@ -159,7 +159,7 @@ At this stage, the analysis was initialized by Smabbler system. The request resu
 
 After initializing the analysis you can check its status. You will need the `operationId` identifier from the previous step (`/analysis/initialize` request response).
 
-To check the analysis status, send `/analyze/status` POST request with the `operationId` identifier set in JSON body:
+To check the analysis status, send `/analyze/status` POST request with the `operationId` identifier set in the JSON body:
 
 ![obraz](https://github.com/Smabbler/Docs/assets/171017870/d52edcda-a9fb-44b8-abaf-d066fb1c4044)
 
@@ -174,7 +174,7 @@ Observe the `status` field in the response (see [Analysis statuses docs](#analys
 
 If the analysis has been completed and the status is `processed`, you can fetch the analysis results. You will need the operationId identifier from the previous step (/analysis/initialize request response).
 
-To fetch results, send an `/analyze/result` POST request with the `operationId` identifier set in JSON body:
+To fetch the results, send an `/analyze/result` POST request with the `operationId` identifier set in the JSON body:
 
 ![obraz](https://github.com/Smabbler/Docs/assets/171017870/9e910786-0e4e-4559-82ab-f61e5603a850)
 
