@@ -1,6 +1,8 @@
 # Smabbler API
 
+
 Smabbler API is an internet-facing REST API that allows you to analyze text using Smabbler language models.
+
 ---
 
 ## Table of contents
