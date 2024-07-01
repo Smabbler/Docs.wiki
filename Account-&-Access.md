@@ -1,6 +1,6 @@
 # Account & Access
 
-To get started with Smabbler, first you need account. You will find here necessary informations.
+To get started with Smabbler, first you need an account. You will find the necessary information below.
 
 ---
 
@@ -11,19 +11,19 @@ To get started with Smabbler, first you need account. You will find here necessa
   * [1.2. How to get paid regular access via AWS Marketplace product subscription?](#howToGetAwsMarketplaceAccess)
 - [2. How to upgrade early access to AWS Marketplace?](#howToUpgrade)
   * [2.1. How to upgrade when not logged in?](#howToUpgradeNotLogged)
-  * [2.2. How to upgrade logged in?](#howToUpgradeLogged)
+  * [2.2. How to upgrade while logged in?](#howToUpgradeLogged)
 ---
 
 ## 1. How to get access to Smabbler? <a id="howToGetAccess"></a>
 
-You can get access to Smabbler and create account in two ways:
+You can get access to Smabbler and create an account in two ways:
 
  - free early access - by invitation from Smabbler - [see how](#howToGetFreeAccess)
  - paid regular access - by AWS Marketplace subscription - [see how](#howToGetAwsMarketplaceAccess)
 
 ### 1.1. How to get free early access to Smabbler? <a id="howToyGetFreeEarlyAccess"></a>
 
-To get free early access please [join alpha testing](https://www.smabbler.com/alpha). Just tell us your e-mail and wait for contact from Smabbler :)
+To get free early access please [join alpha testing](https://www.smabbler.com/alpha). Just provide us your e-mail and wait for contact from Smabbler :)
 
 ![obraz](https://github.com/Smabbler/Docs/assets/171017870/53a119a0-fb2e-4843-bb2f-96095d9f5276)
 
@@ -34,11 +34,11 @@ You can get regular access with paid subscription via AWS Marketplace product su
 
  - Open your web browser and navigate to our product page on AWS Marketplace: https://aws.amazon.com/marketplace/pp/prodview-slsrmfr7mpwuw
 
- - On the product page "Auto-text-labeler | Beta", click "View purchase options" button.
+ - On the product page "Auto-text-labeler | Beta", click the "View purchase options" button.
 
 ![image](https://github.com/Smabbler/PortalDocs/assets/171017870/18d652ba-12ef-4de3-b6f1-68da9fcb7039)
 
- - On the next page, press "Subscribe" button.
+ - On the next page, press the "Subscribe" button.
 
 ![image](https://github.com/Smabbler/PortalDocs/assets/171017870/59f762ff-598e-42d6-876a-2ed6cca8d2c1)
 
@@ -62,7 +62,7 @@ You can get regular access with paid subscription via AWS Marketplace product su
 
 ![image](https://github.com/Smabbler/PortalDocs/assets/171017870/0b2c59a5-0b58-4c0b-987e-d65a818e287c)
 
- - On the home page, click "Log in" button, and you can log in using the temporary password sent to you via email.
+ - On the home page, click the "Log in" button, and you can log in using the temporary password sent to you via email.
 
 ![image](https://github.com/Smabbler/PortalDocs/assets/171017870/d8d3cf08-2ddf-493f-a6b7-dc1a255c87bd)
 ![image](https://github.com/Smabbler/PortalDocs/assets/171017870/ae72cde7-cd37-4608-9853-050defa8bc03)
