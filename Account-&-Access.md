@@ -23,14 +23,14 @@ You can get access to Smabbler and create an account in two ways:
 
 ### 1.1. How to get free early access to Smabbler? <a id="howToyGetFreeEarlyAccess"></a>
 
-To get free early access please [join alpha testing](https://www.smabbler.com/alpha). Just provide us with your email and wait for Smabbler to contact you :)
+To get free early access, please [join alpha testing](https://www.smabbler.com/alpha). Just provide us with your email and wait for Smabbler to contact you :)
 
 ![obraz](https://github.com/Smabbler/Docs/assets/171017870/53a119a0-fb2e-4843-bb2f-96095d9f5276)
 
 
 ### 1.2. How to get paid regular access via AWS Marketplace product subscription? <a id="howToGetAwsMarketplaceAccess"></a>
 
-You can get regular access with paid subscription via AWS Marketplace product subscription:
+You can get regular access with a paid subscription via AWS Marketplace product subscription:
 
  - Open your web browser and navigate to our product page on AWS Marketplace: https://aws.amazon.com/marketplace/pp/prodview-slsrmfr7mpwuw
 
@@ -84,7 +84,7 @@ There are two possible scenarios:
 - [User not logged into the portal account](#howToUpgradeNotLogged)
 - [User logged into the portal](#howToUpgradeLogged)
 
-### 2.1 Scenario 1: User is not logged into their account with a Whitelist subscription <a id="howToUpgradeNotLogged"></a>
+### 2.1. Scenario 1: User is not logged into their account with a Whitelist subscription <a id="howToUpgradeNotLogged"></a>
 - Open your web browser and navigate to our product page on AWS Marketplace: https://aws.amazon.com/marketplace/pp/prodview-slsrmfr7mpwuw
 
 - On the product page "Auto-text-labeler | Beta", click the "View purchase options" button.
@@ -99,10 +99,10 @@ There are two possible scenarios:
 
 ![image](https://github.com/Smabbler/PortalDocs/assets/171017870/0f4aa373-2731-4361-b876-74c29325543f)
 
-- If you prefer not to create a new account but want to upgrade your subscription, just provide us your already registered email with whitelist subscription type.
+- If you prefer not to create a new account but want to upgrade your subscription, just provide us with your already registered email with a whitelist subscription type.
 
 ![image](https://github.com/Smabbler/PortalDocs/assets/171017870/f3818693-3fe7-45b3-8928-670e5cd3eed7)
-- You will be asked if you want to upgrade account, press upgrade button to proceed. You will be asked to log in.
+- You will be asked if you want to upgrade your account, press the upgrade button to proceed. You will be asked to log in.
 
 ![image](https://github.com/Smabbler/PortalDocs/assets/171017870/40fd7bb8-816d-4953-85c6-0d64150f179e)
 
@@ -118,11 +118,11 @@ There are two possible scenarios:
 
 ![image](https://github.com/Smabbler/PortalDocs/assets/171017870/a0766cc6-49fa-409c-95dc-f598d04b5966)
 
-- To confirm, go to the "Account" tab in the "Subscription" section. The current subscription information, i.e., "AWSMarketplace," should appear in the "Subscription type" field.
+- To confirm, go to the "Subscription" section in the "Account" tab. The current subscription information, i.e., "AWS Marketplace" should appear in the "Subscription type" field.
 
 ![image](https://github.com/Smabbler/PortalDocs/assets/171017870/150eea9a-b72c-48fd-8ec8-3ceb49760a69)
 
-### 2.2 Scenario 2: User is logged into their account with a Whitelist subscription <a id="howToUpgradeLogged"></a>
+### 2.2. Scenario 2: User is logged into their account with a Whitelist subscription <a id="howToUpgradeLogged"></a>
 
 - Visit our product page on AWS Marketplace: https://aws.amazon.com/marketplace/pp/prodview-slsrmfr7mpwuw
 
@@ -150,6 +150,6 @@ There are two possible scenarios:
 
 ![image](https://github.com/Smabbler/PortalDocs/assets/171017870/9d80f6c7-4fee-40a2-a567-ee344415dd3c)
 
-- To confirm, go to the "Account" tab in the "Subscription" section. The current subscription information, i.e., "AWSMarketplace," should appear in the "Subscription type" field.
+- To confirm, go to the "Subscription" section in the "Account" tab. The current subscription information, i.e., "AWS Marketplace" should appear in the "Subscription type" field.
 
 ![image](https://github.com/Smabbler/PortalDocs/assets/171017870/150eea9a-b72c-48fd-8ec8-3ceb49760a69)
