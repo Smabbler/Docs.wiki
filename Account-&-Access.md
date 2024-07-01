@@ -77,21 +77,21 @@ You can get regular access with paid subscription via AWS Marketplace product su
 
 ## 2. How to upgrade early access to AWS Marketplace? <a id="howToUpgrade"></a>
 
-If you has been invited to check Smabbler as early bird (aka Whitelist subscription) you can upgrade your account to AWS Marketplace paid subscription.
+If you have been invited to check Smabbler as an early bird (aka Whitelist subscription), you can upgrade your account to AWS Marketplace paid subscription.
 
-There are two scenarios possible:
+There are two possible scenarios:
 
-- [User not logged in portal account](#howToUpgradeNotLogged)
-- [User logged in portal](#howToUpgradeLogged)
+- [User not logged into the portal account](#howToUpgradeNotLogged)
+- [User logged into the portal](#howToUpgradeLogged)
 
 ### 2.1 Scenario 1: User is not logged into their account with a Whitelist subscription <a id="howToUpgradeNotLogged"></a>
 - Open your web browser and navigate to our product page on AWS Marketplace: https://aws.amazon.com/marketplace/pp/prodview-slsrmfr7mpwuw
 
-- On the product page "Auto-text-labeler | Beta", click "View purchase options" button.
+- On the product page "Auto-text-labeler | Beta", click the "View purchase options" button.
 
 ![image](https://github.com/Smabbler/PortalDocs/assets/171017870/5b4d081e-eaba-4438-8771-264dbc48c60e)
 
-- On the next page, press "Subscribe" button.
+- On the next page, press the "Subscribe" button.
 
 ![image](https://github.com/Smabbler/PortalDocs/assets/171017870/1184ac41-70db-43d8-94b6-9ff17a85f158)
 
@@ -126,11 +126,11 @@ There are two scenarios possible:
 
 - Visit our product page on AWS Marketplace: https://aws.amazon.com/marketplace/pp/prodview-slsrmfr7mpwuw
 
-- On the product page "Auto-text-labeler | Beta", click "View purchase options" button.
+- On the product page "Auto-text-labeler | Beta", click the "View purchase options" button.
 
 ![image](https://github.com/Smabbler/PortalDocs/assets/171017870/a8c8e926-744d-4edc-a61a-ec100abc60e9)
 
-- On the next page, press "Subscribe" button.
+- On the next page, press the "Subscribe" button.
 
 ![image](https://github.com/Smabbler/PortalDocs/assets/171017870/84d73b09-9d87-44f5-97e0-af33ba62e636)
 
