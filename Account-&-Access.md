@@ -102,7 +102,7 @@ There are two possible scenarios:
 - If you prefer not to create a new account but want to upgrade your subscription, just provide us with your already registered email with a whitelist subscription type.
 
 ![image](https://github.com/Smabbler/PortalDocs/assets/171017870/f3818693-3fe7-45b3-8928-670e5cd3eed7)
-- You will be asked if you want to upgrade your account, press the upgrade button to proceed. You will be asked to log in.
+- You will be asked if you want to upgrade your account, press the "Upgrade" button to proceed. You will be asked to log in.
 
 ![image](https://github.com/Smabbler/PortalDocs/assets/171017870/40fd7bb8-816d-4953-85c6-0d64150f179e)
 
