@@ -13,5 +13,6 @@ For specific module guides use pages tab on right part of page.
 - [3. API](https://github.com/Smabbler/Docs/wiki/API-guide)
 - [4. Analysis](https://github.com/Smabbler/Docs/wiki/Analysis-Guide)
 - [5. Q-Lab](https://github.com/Smabbler/Docs/wiki/Q%E2%80%90Lab-Guide)
+- [6. SDK's](https://github.com/Smabbler/Docs/wiki/SDK's)
 
 ---
