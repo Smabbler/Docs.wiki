@@ -59,7 +59,8 @@ To build a query, there are two options:
 
 - `SYNONYMS`: Get a query for concepts with the same meaning (synonymous).
 
-![drugs availability narrow](https://github.com/user-attachments/assets/2ba0cceb-a670-4316-971e-e990487c944a)
+![synonyms](https://github.com/user-attachments/assets/a61333da-7b85-486c-ab4e-0fbb22f2c9fe)
+
 
 - `SIMILARS`: Extend your queries with similar terms but in a much wider context.
 
@@ -72,15 +73,17 @@ For the entered text, select the desired annotation type to identify specific li
 - `All`: Annotates all phrases.
 - `Noun Phrase`: Labels noun phrases, which include a noun and its modifiers.
 
-![noun phrase2](https://github.com/user-attachments/assets/1f40a11f-52a3-4ebb-8b55-038d0d2b8e2e)
+example sentence: _The little girl wandered through the beautiful garden, pausing occasionally to smell the fragrant flowers._
+
+![noun phrases](https://github.com/user-attachments/assets/b78dabe3-fa24-4117-b510-b18de99a5227)
 
 - `Verb Phrase`: Labels verb phrases, which consist of a verb and any object or modifier directly related to it.
 
-![verb phrase](https://github.com/user-attachments/assets/d76ea8c0-ea94-4511-b1ca-ddb8397c6780)
+![verb phrases](https://github.com/user-attachments/assets/9706e7fe-3d49-4150-8b1a-83b573a267aa)
 
 - `Descriptive Phrase`: Labels descriptive phrases that provide additional information about a noun or a verb.
 
-![descriptive phrase](https://github.com/user-attachments/assets/d2d14191-d1cc-4489-a8ba-64ec079b3a7e)
+![descriptive phrases](https://github.com/user-attachments/assets/4506f0b8-8e43-4c7a-b21f-f347e3ebe84b)
 
 ### 1.4. Queries preview and model generation
 
