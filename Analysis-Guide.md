@@ -2,7 +2,7 @@ In the `Analysis` section, you can analyze your own text (up to 4000 characters)
 
 ---
 
-## Table of contents
+## Contents
 
 - [1. Text Path Analysis](#textPathAnalysis)
   * [1.1. Text Path Analysis Results](#textPathAnalysisResults)
