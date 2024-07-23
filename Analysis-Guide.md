@@ -1,7 +1,5 @@
 In the `Analysis` section, you can analyze your own text (up to 4000 characters), choose a random quote, or upload a CSV file containing your dataset.
 
----
-
 ## Contents
 
 - [1. Text Path Analysis](#textPathAnalysis)
@@ -56,7 +54,7 @@ _TIP: In the text preview window seen on the first four tabs, you can hover over
 
 ![JSON](https://github.com/user-attachments/assets/7ad0cb95-cf26-425d-bc6c-f260315c5d25)
 
-
+---
 
 ## 2. CSV File Analysis <a id="csvFileAnalysis"></a>
 
