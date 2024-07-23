@@ -1,4 +1,4 @@
-Smabbler SDK's makes easier to use [Smabbler API](https://github.com/Smabbler/Docs/wiki/API-guide).
+Smabbler SDKs make it easier to use [Smabbler API](https://github.com/Smabbler/Docs/wiki/API-guide).
 
 ---
 ## Currently supported platforms
@@ -9,9 +9,9 @@ Smabbler SDK's makes easier to use [Smabbler API](https://github.com/Smabbler/Do
 
 ### 1. Python <a id="python"></a>
 
-Python SDK allows to use Smabbler API in Python environment.
+Python SDK allows to use the Smabbler API in the Python environment.
 
-To add python SDK add the following to the requirements.txt:
+To add the Python SDK, add the following to the `requirements.txt`:
 
 ```txt
 --extra-index-url https://pkgs.dev.azure.com/Smabbler/Smabbler.Sdk/_packaging/smabblersdkfeed/pypi/simple/
