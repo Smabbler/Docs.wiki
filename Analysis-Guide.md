@@ -1,16 +1,25 @@
-## 1. Analysis Guide
+In the `Analysis` section, you can analyze your own text (up to 4000 characters), choose a random quote, or upload a CSV file containing your dataset.
 
-In the **Analysis** section, you can analyze your own text (up to 4000 characters), choose a random quote, or upload a CSV file containing your dataset.
+---
+
+## Table of contents
+
+- [1. Text Path Analysis](#textPathAnalysis)
+  * [1.1. Text Path Analysis Results](#textPathAnalysisResults)
+- [2. CSV File Analysis](#csvFileAnalysis)
+  * [2.1. CSV File Analysis Results](#csvFileAnalysisResults)
+
+---
 
 
-### 1.1. Text Path Analysis
+## 1. Text Path Analysis <a id="textPathAnalysis"></a>
 
 If you choose the `Text` path:
 
 1. Select a predefined topical model or your own text model (if activated). Clicking on a predefined model will display more information about it underneath.
 2. Insert your own text in the text field area or choose from ready-made example sentences. Once the analysis is finished, you will see a results page with five tabs.
 
-#### 1.1.1. Text Path Analysis Results
+### 1.1. Text Path Analysis Results <a id="textPathAnalysisResults"></a>
 
 - `CLASSIFICATION`
   - In the table, you'll find the model used for processing your sentence, the category, and the result recognized by the applied model. The "Match A and B" section provides an explanation of the result.
@@ -22,7 +31,7 @@ If you choose the `Text` path:
   - Here, your sentence(s) are broken down into their constituent parts and classified into various grammatical phrases to help you understand their structure and relationships within the sentences.
 
 - `GRAMMAR`
-  - Here, grammatical structures of your sentence(s) are identified. Each relationship describes how one word or phrase is connected to another in terms of grammatical structure and semantic meaning. This tab divides phrases into verb and noun phrases and assigns roles to each word or phrase.
+  - Here, the grammatical structures of your sentence(s) are identified. Each relationship describes how one word or phrase is connected to another in terms of grammatical structure and semantic meaning. This tab divides phrases into verb and noun phrases and assigns roles to each word or phrase.
   Underneath the field with your text, you can find the detected language.
 
 - `JSON`
@@ -31,7 +40,7 @@ If you choose the `Text` path:
 In the text preview window seen on the first four tabs, you can hover over a word to see a small tooltip with the word's unified base and type.
 
 
-### 1.2. CSV File Analysis
+## 2. CSV File Analysis <a id="csvFileAnalysis"></a>
 
 If you choose the `CSV file` path:
 
@@ -39,7 +48,7 @@ If you choose the `CSV file` path:
 2. As your file is uploaded, select a column with a unique ID (step 1) and a column with text for analysis (step 2). If you need to review the original file, use the `Preview CSV` tab above. In Step 3, you can choose any columns from the original file that you wish to include in the results file.
 3. Next, select a predefined topical model or your own text model (if activated) and click the `Analyze` button to start.
 
-#### 1.2.1. CSV File Analysis Results
+### 2.1. CSV File Analysis Results <a id="csvFileAnalysisResults"></a>
 
 Once the analysis process is finished, you will see three buttons:
 
