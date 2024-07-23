@@ -30,7 +30,7 @@ In this section you will find details about portal functionalities.
 
 ### 1.1. Account & API access management <a id="accountAndApiManagement"></a>
 
-Account management can be done in _Account_ tab. 
+Account management can be done in the _Account_ tab. 
 
 Here you can find information such as:
 
