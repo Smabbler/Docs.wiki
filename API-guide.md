@@ -5,7 +5,7 @@ Smabbler API is an internet-facing REST API that allows you to analyze text usin
 
 ---
 
-## Table of contents
+## Contents
 
 * [1. API Overview](#apiOverview)
   * [1.1. API fundamentals](#apiOverview)
