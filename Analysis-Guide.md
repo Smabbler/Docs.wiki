@@ -62,8 +62,7 @@ _TIP: In the text preview window seen on the first four tabs, you can hover over
 
 If you choose the `CSV file` path:
 
-1. Upload your CSV file containing the dataset. You can upload it by dragging the file to the drop file box or by browsing for it.
-Remember that in this version, you'll see results for the first 100 records. Currently, the maximum supported file size is 10 MB.
+1. Upload your CSV file containing the dataset. You can upload it by dragging the file to the drop area or click on the `BROWSE...` button and select a file. Remember that in this version, you'll see results for the first 100 records. Currently, the maximum supported file size is 10 MB.
 
 ![csv file path](https://github.com/user-attachments/assets/759520d6-0c8b-4e28-b817-ca985bdcabdb)
 
