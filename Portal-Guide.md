@@ -1,10 +1,10 @@
 # Smabbler Portal
 
-Smabbler Portal is main user interface for accessing and managing user account features and functionalities. 
+Smabbler Portal is the main user interface for accessing and managing user account features and functionalities. 
 
-Beta stage portal is available via web browser -> [Smabbler Beta Portal](https://beta.cloud.smabbler.com).
+The Beta stage portal is available via web browser -> [Smabbler Beta Portal](https://beta.cloud.smabbler.com).
 
-Please see [this article](https://github.com/Smabbler/Docs/wiki/Account-&-Access#howToGetAccess) to see how to get access to Smabbler Portal.
+Please see [this article](https://github.com/Smabbler/Docs/wiki/Account-&-Access#howToGetAccess) to learn how to access Smabbler Portal.
 
 ---
 
@@ -26,46 +26,44 @@ Please see [this article](https://github.com/Smabbler/Docs/wiki/Account-&-Access
 
 ## 1. Functionalities <a id="functionalities"></a>
 
-In this section You will find details about portal functionalites.
+In this section you will find details about portal functionalities.
 
 ### 1.1. Account & API access management <a id="accountAndApiManagement"></a>
 
 Account management can be done in _Account_ tab. 
 
-Here, You can find informations such as:
+Here you can find information such as:
 
-- User information(s) - Name, Email, etc.
-- Subscription - type, status, last update and expiration time of current account subscription
-- API - details about API Access - API url and API Key. 
-  * If you suspect that your API key has been compromised, you should roll the key -> [How to roll API Key?](#howToRollApiKey)
+- User information - Name, Email, etc.
+- Subscription - type, status, last update and expiration time of the current account subscription
+- API - details about API access - API url and API Key. 
+  * If you suspect that your API key has been compromised, you should roll the key -> [How to roll an API Key?](#howToRollApiKey)
 
 ![Account and API management](https://github.com/Smabbler/Docs/assets/171017870/0362f5c3-1d84-45c4-bfcd-68cd612b0de3)
 
 ### 1.2. Text analysis <a id="textAnalysis"></a>
 
-Text analysis can be done in _Analysis_ tab in two ways:
+Text analysis can be done in the _Analysis_ tab in two ways:
 
-- Single text analysis - page displayed by default after choosing _Analysis_ tab.  ([for beta stage click here](https://beta.cloud.smabbler.com/user/analysis/text))
+- Single text analysis - page displayed by default after choosing the _Analysis_ tab.  ([for beta stage click here](https://beta.cloud.smabbler.com/user/analysis/text))
 
 ![text-analysis](https://github.com/Smabbler/Docs/assets/171017870/5bd76033-ccd8-42e3-8bce-6f5224a21b94)
 
-- CSV text file analysis - click _CSV File_ from top bar sub menu after choosing _Analysis_ tab. ([for beta stage click here](https://beta.cloud.smabbler.com/user/analysis/csv))
+- CSV text file analysis - click _CSV File_ from the top bar sub menu after choosing the _Analysis_ tab. ([for beta stage click here](https://beta.cloud.smabbler.com/user/analysis/csv))
 
 ![csv-analysis](https://github.com/Smabbler/Docs/assets/171017870/7be29f5b-fe90-49be-8517-ae8ca12263f8)
 
-Please note that only first 100 records from file will be analyzed, and file size cannot exceed 10 MB.
-
 You can find more details about analysis in the [Analysis Guide](https://github.com/Smabbler/Docs/wiki/Analysis-Guide).
 
-__! Please note that single text and CSV file text analysis uses API under the hood, and you might be charged for usage !__
+__! Please note that single text and CSV file text analysis use the API under the hood, and you might be charged for usage!__
 
 Typical API use flow (for every analyzed text):
 
- - Initial request with analysis initialization -> `/analyze/initialize` endpoint
- - `/analyze/status` endpoint request(s) repeated every second until analysis processed
+ - initial request with analysis initialization -> `/analyze/initialize` endpoint
+ - `/analyze/status` endpoint request(s) repeated every second until analysis is processed
  - final request for analysis result obtaining - `/analyze/result` endpoint
 
-You can find more details about API in the [API Guide](https://github.com/Smabbler/Docs/wiki/Api-guide).
+You can find more details about the API in the [API Guide](https://github.com/Smabbler/Docs/wiki/Api-guide).
 
 ### 1.3. API Docs <a id="apiDocs"></a>
 
@@ -73,37 +71,37 @@ In the _API_ tab you can find API docs in standard Swagger UI:
 
 ![api-docs](https://github.com/Smabbler/Docs/assets/171017870/171b8760-138d-4d23-aea6-3e81c8f4c464)
 
-By default, when yours subscription is active and API key is available, swagger is configured to use your api key for authorization. You can observe that padlock icon is closed:
+By default, when your subscription is active and the API key is available, Swagger is configured to use your API key for authorization. You can observe that the padlock icon is closed:
 
 ![api-docs-padlock](https://github.com/Smabbler/Docs/assets/171017870/e82932d9-f02c-40a1-92d2-88ba3e7c5b19)
 
-You can check and send some requests using swagger interface by selecting endpoint, clicking _Try it out_ button, and then sending request by _Execute_ button.
+You can check and send some requests using the Swagger interface by selecting the endpoint, clicking the _Try it out_ button, and then sending request by the _Execute_ button.
 
 Sample `/algorithm/versions` endpoint response:
 
 ![api-docs-request-without-key](https://github.com/Smabbler/Docs/assets/171017870/187d71ed-da7a-42ed-bea4-200e7dc126bf)
 
-You can find more details about API in the [API Guide](https://github.com/Smabbler/Docs/wiki/Api-guide).
+You can find more details about the API in the [API Guide](https://github.com/Smabbler/Docs/wiki/Api-guide).
 
 ### 1.4. _Q-Lab_  <a id="qlab"></a>
 
-**! Currently, _Q-Lab_ is research & development feature available in alpha stage (please click [here](https://www.smabbler.com/alpha) to get more info) !**
+**! Currently, _Q-Lab_ is a research & development feature available in the alpha stage (please click [here](https://www.smabbler.com/alpha) to get more info) !**
 
 _Q-Lab_ is a powerful tool for creating custom language models for text labeling and classification in just a few simple steps.
 
-To access, please select _Q-Lab_ in left side menu. ([Or click here](https://beta.cloud.smabbler.com/user/query))
+To access, please select _Q-Lab_ in the left-side menu.
 
-At beginning you will see initial view:
+At the beginning you will see:
 
 ![qlab-initial-view](https://github.com/Smabbler/Docs/assets/171017870/a2aa5320-d0c2-4bda-a577-68d029bec7d8)
 
-In initial view you can:
+In the initial view you can:
 
- - create new model by clicking `CREATE NEW MODEL` button
- - disable initial view and show regular interface by clicking `Don't show this page anymore` button
- - view quick guide in bottom section
+ - create new model by clicking the `CREATE NEW MODEL` button
+ - disable the initial view and show the regular interface by clicking `Don't show this page anymore` button
+ - view the quick guide in the bottom section
 
-After choosing regular view you will see your's model list:
+After choosing regular view you will see your model list:
 
 ![qlab-regular-view](https://github.com/Smabbler/Docs/assets/171017870/a7c995b7-4dfe-4845-8bce-c85234c54983)
 
