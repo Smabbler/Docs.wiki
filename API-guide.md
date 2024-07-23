@@ -1,6 +1,3 @@
-# Smabbler API
-
-
 Smabbler API is an internet-facing REST API that allows you to analyze text using Smabbler language models.
 
 ---
@@ -11,6 +8,8 @@ Smabbler API is an internet-facing REST API that allows you to analyze text usin
   * [1.1. API fundamentals](#apiOverview)
   * [1.2. API endpoints](#apiEndpoints)
   * [1.3. API key](#apiKey)
+    * [1.3.1. How to get the API Key?](#howToGetApiKey)
+    * [1.3.2. How to roll the API Key?](#howToRollApiKey)
   * [1.4. Analysis statuses](#analysisStatuses)
   * [1.5. Language models](#languageModels)
   * [1.6. Limits and quotas](#limitsQuotas)
@@ -56,15 +55,49 @@ The base API url can be found in [Smabbler Portal](https://github.com/Smabbler/D
 Access to the Smabbler API is granted via an API Key. Each request must have an API key value set as `x-api-key` header value.
 
 
-The API key is assigned to a Smabbler account and can be found in [Smabbler Portal](https://github.com/Smabbler/Docs/wiki/Portal-Guide#howToGetApiKey).
+The API key is assigned to a Smabbler account and can be found in Smabbler Portal -> `Account` tab.
 
 Please note that the API key is secret and must be treated appropriately to minimize the risk of leakage.
-However, if you suspect that your API key has been compromised, you can roll your API key. Key roll will invalidate the current one and generate new key value. API Key roll can be done in [Smabbler Portal](https://github.com/Smabbler/Docs/wiki/Portal-Guide#howToRollApiKey).
+However, if you suspect that your API key has been compromised, you can roll your API key. Key roll will invalidate the current one and generate new key value. API Key roll can be done in Smabbler Portal -> `Account` tab.
 
 By default, API key has an infinite lifetime. It can be disabled in two cases:
 
 - if the key has been rolled
 - if the account subscription has expired or ended
+
+#### 1.3.1. How to get the API Key? <a id="howToGetApiKey"></a>
+
+To get your API key go to the `Account` tab. The API key can be found in the `API` section. 
+
+If everything is OK, the key status should be `Active`. The key value can be viewed or copied using built-in buttons:
+
+![account-api-key](https://github.com/Smabbler/Docs/assets/171017870/31814111-8068-47d3-b50d-752f1c0987c5)
+
+If your subscription is not active, the key may have the status unavailable or inactive:
+
+![account-api-key-inactive](https://github.com/Smabbler/Docs/assets/171017870/e95fa454-22d0-4469-be85-fee62b968193)
+
+#### 1.3.2. How to roll the API Key? <a id="howToRollApiKey"></a>
+
+If you suspect that your API key has leaked or been compromised, you should roll the key. 
+
+Doing so will invalidate your current API key and create a new one.
+
+To roll API key open `Account` tab, and then in `API` section click on the `ROLL API KEY` button:
+
+![account-api-key-roll](https://github.com/Smabbler/Docs/assets/171017870/37ec92d1-986e-43d1-8ff0-a175404cd3de)
+
+After clicking, a confirmation dialog will pop-up. If you are sure, please confirm the key roll:
+
+![account-api-key-roll-dialog](https://github.com/Smabbler/Docs/assets/171017870/744b582d-cc61-4575-90a9-0fc68b901679)
+
+After that, the key status will change to `Pending` for a few moments, until the new key becomes available:
+
+![account-api-key-roll-pending](https://github.com/Smabbler/Docs/assets/171017870/8108bdab-fdcf-419c-9ac7-b39a95ff5832)
+
+![account-api-key-roll-new-key](https://github.com/Smabbler/Docs/assets/171017870/88c0ddd8-9b84-4a11-aeea-bd26b69468f9)
+
+Please note that the API key creation timestamp will also update, which can be used for key identification.
 
 ### 1.4. Analysis statuses <a id="analysisStatuses"></a>
 
