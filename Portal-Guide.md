@@ -30,7 +30,7 @@ In this section you will find details about portal functionalities.
 
 ### 1.1. Account & API access management <a id="accountAndApiManagement"></a>
 
-Account management can be done in the _Account_ tab. 
+Account management can be done in the `Account` tab. 
 
 Here you can find information such as:
 
@@ -43,13 +43,13 @@ Here you can find information such as:
 
 ### 1.2. Text analysis <a id="textAnalysis"></a>
 
-Text analysis can be done in the _Analysis_ tab in two ways:
+Text analysis can be done in the `Analysis` tab in two ways:
 
-- Single text analysis - page displayed by default after choosing the _Analysis_ tab.  ([for beta stage click here](https://beta.cloud.smabbler.com/user/analysis/text))
+- Single text analysis - page displayed by default after choosing the `Analysis` tab.  ([for beta stage click here](https://beta.cloud.smabbler.com/user/analysis/text))
 
 ![text-analysis](https://github.com/Smabbler/Docs/assets/171017870/5bd76033-ccd8-42e3-8bce-6f5224a21b94)
 
-- CSV text file analysis - click _CSV File_ from the top bar sub menu after choosing the _Analysis_ tab. ([for beta stage click here](https://beta.cloud.smabbler.com/user/analysis/csv))
+- CSV text file analysis - click `CSV File` from the top bar sub menu after choosing the `Analysis` tab. ([for beta stage click here](https://beta.cloud.smabbler.com/user/analysis/csv))
 
 ![csv-analysis](https://github.com/Smabbler/Docs/assets/171017870/7be29f5b-fe90-49be-8517-ae8ca12263f8)
 
@@ -67,7 +67,7 @@ You can find more details about the API in the [API Guide](https://github.com/Sm
 
 ### 1.3. API Docs <a id="apiDocs"></a>
 
-In the _API_ tab you can find API docs in standard Swagger UI:
+In the `API` tab you can find API docs in standard Swagger UI:
 
 ![api-docs](https://github.com/Smabbler/Docs/assets/171017870/171b8760-138d-4d23-aea6-3e81c8f4c464)
 
@@ -75,7 +75,7 @@ By default, when your subscription is active and the API key is available, Swagg
 
 ![api-docs-padlock](https://github.com/Smabbler/Docs/assets/171017870/e82932d9-f02c-40a1-92d2-88ba3e7c5b19)
 
-You can check and send some requests using the Swagger interface by selecting the endpoint, clicking the _Try it out_ button, and then sending request by the _Execute_ button.
+You can check and send some requests using the Swagger interface by selecting the endpoint, clicking the `Try it out` button, and then sending request by the `Execute` button.
 
 Sample `/algorithm/versions` endpoint response:
 
@@ -83,13 +83,13 @@ Sample `/algorithm/versions` endpoint response:
 
 You can find more details about the API in the [API Guide](https://github.com/Smabbler/Docs/wiki/Api-guide).
 
-### 1.4. _Q-Lab_  <a id="qlab"></a>
+### 1.4. Q-Lab  <a id="qlab"></a>
 
-**! Currently, _Q-Lab_ is a research & development feature available in the alpha stage (please click [here](https://www.smabbler.com/alpha) to get more info) !**
+_Currently, Q-Lab is a research & development feature available in the alpha stage (please click [here](https://www.smabbler.com/alpha) to get more info)!_
 
-_Q-Lab_ is a powerful tool for creating custom language models for text labeling and classification in just a few simple steps.
+Q-Lab is a powerful tool for creating custom language models for text labeling and classification in just a few simple steps.
 
-To access, please select _Q-Lab_ in the left-side menu.
+To access, please select `Q-Lab` in the left-side menu.
 
 At the beginning you will see:
 
