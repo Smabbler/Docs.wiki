@@ -1,5 +1,3 @@
-# Smabbler Portal
-
 Smabbler Portal is the main user interface for accessing and managing user account features and functionalities. 
 
 The Beta stage portal is available via web browser -> [Smabbler Beta Portal](https://beta.cloud.smabbler.com).
@@ -10,46 +8,42 @@ Please see [this article](https://github.com/Smabbler/Docs/wiki/Account-&-Access
 
 ## Contents
 
-- [1. Portal functionalities](#functionalities)
-  * [1.1. Account & API access management](#accountAndApiManagement)
-  * [1.2. Text analysis](#textAnalysis)
-  * [1.3. API docs](#apiDocs)
-  * [1.4. Q-Lab](#qlab)
-- [2. How to?](#howto)
-  * [2.1. How to analyze single text?](#howToAnalyseText)
-  * [2.2. How to analyze CSV text file?](#howToAnalyseCsv)
-  * [2.3. How to get API Key?](#howToGetApiKey)
-  * [2.4. How to roll API Key?](#howToRollApiKey)
+- [1. Account & API access management](#accountAndApiManagement)
+- [2. Text analysis](#textAnalysis)
+- [3. API docs](#apiDocs)
+- [4. Q-Lab](#qlab)
  
-
  ---
 
-## 1. Functionalities <a id="functionalities"></a>
 
-In this section you will find details about portal functionalities.
+## 1. Account & API access management <a id="accountAndApiManagement"></a>
 
-### 1.1. Account & API access management <a id="accountAndApiManagement"></a>
+Account management can be done in the `Account` tab. The page provides essential details about the user profile, subscription and API key.
 
-Account management can be done in the `Account` tab. 
+In the `User Information` section, you can find details from your registration, such as your name, company, job title, email address, account creation date.
 
-Here you can find information such as:
+In the `Subscription` section, you can check your current subscription plan, its status (active/inactive), the most recent update date and time and the subscription expiration date.
 
-- User information - Name, Email, etc.
-- Subscription - type, status, last update and expiration time of the current account subscription
-- API - details about API access - API url and API Key. 
-  * If you suspect that your API key has been compromised, you should roll the key -> [How to roll an API Key?](#howToRollApiKey)
+
+In the `API` section, you will find:
+- API Url: The endpoint URL for accessing the API.
+- API Key Status: The status of your API key (active/inactive/pending).
+- API Key: Your unique API key.
+
+The `ROLL API KEY` button allows you to invalidate your current API key and generate a new one if needed. Click [here](https://github.com/Smabbler/Docs/wiki/API-guide#132-how-to-roll-the-api-key-) for a quick guide how to do it.
+
 
 ![Account and API management](https://github.com/Smabbler/Docs/assets/171017870/0362f5c3-1d84-45c4-bfcd-68cd612b0de3)
 
-### 1.2. Text analysis <a id="textAnalysis"></a>
+## 2. Text analysis <a id="textAnalysis"></a>
 
 Text analysis can be done in the `Analysis` tab in two ways:
 
-- Single text analysis - page displayed by default after choosing the `Analysis` tab.  ([for beta stage click here](https://beta.cloud.smabbler.com/user/analysis/text))
+- Single text analysis - page displayed by default after choosing the `Analysis` tab.
 
 ![text-analysis](https://github.com/Smabbler/Docs/assets/171017870/5bd76033-ccd8-42e3-8bce-6f5224a21b94)
 
-- CSV text file analysis - click `CSV File` from the top bar sub menu after choosing the `Analysis` tab. ([for beta stage click here](https://beta.cloud.smabbler.com/user/analysis/csv))
+- CSV text file analysis - click `CSV File` from the top bar sub menu after choosing the `Analysis` tab.
 
 ![csv-analysis](https://github.com/Smabbler/Docs/assets/171017870/7be29f5b-fe90-49be-8517-ae8ca12263f8)
 
@@ -63,9 +57,9 @@ Typical API use flow (for every analyzed text):
  - `/analyze/status` endpoint request(s) repeated every second until analysis is processed
  - final request for analysis result obtaining - `/analyze/result` endpoint
 
-You can find more details about the API in the [API Guide](https://github.com/Smabbler/Docs/wiki/Api-guide).
+TIP: You can find more details about the API in the [API Guide](https://github.com/Smabbler/Docs/wiki/Api-guide).
 
-### 1.3. API Docs <a id="apiDocs"></a>
+## 3. API Docs <a id="apiDocs"></a>
 
 In the `API` tab you can find API docs in standard Swagger UI:
 
@@ -83,7 +77,7 @@ Sample `/algorithm/versions` endpoint response:
 
 You can find more details about the API in the [API Guide](https://github.com/Smabbler/Docs/wiki/Api-guide).
 
-### 1.4. Q-Lab  <a id="qlab"></a>
+## 4. Q-Lab  <a id="qlab"></a>
 
 _Currently, Q-Lab is a research & development feature available in the alpha stage (please click [here](https://www.smabbler.com/alpha) to get more info)!_
 
@@ -93,102 +87,17 @@ To access, please select `Q-Lab` in the left-side menu.
 
 At the beginning you will see:
 
-![qlab-initial-view](https://github.com/Smabbler/Docs/assets/171017870/a2aa5320-d0c2-4bda-a577-68d029bec7d8)
+![qlab](https://github.com/user-attachments/assets/0f6ca480-e25d-4d4f-bbb0-da23973b3c30)
 
 In the initial view you can:
 
  - create new model by clicking the `CREATE NEW MODEL` button
- - disable the initial view and show the regular interface by clicking `Don't show this page anymore` button
+ - go to the [model list](https://github.com/Smabbler/Docs/wiki/Q%E2%80%90Lab-Guide#1-model-list-) by clicking the `SHOW MY MODEL LIST` button
+ - disable the initial view and show the regular interface by clicking the `Don't show this page anymore` button
  - view the quick guide in the bottom section
 
-After choosing regular view you will see your model list:
+After choosing regular view, you will see your model list:
 
 ![qlab-regular-view](https://github.com/Smabbler/Docs/assets/171017870/a7c995b7-4dfe-4845-8bce-c85234c54983)
 
 You can find more details about Q-lab in the [Q-Lab Guide](https://github.com/Smabbler/Docs/wiki/Q%E2%80%90Lab-Guide).
-
----
-
-## 2. How to? <a id="howto"></a>
-
-In this section you will find short tips on how to perform some actions.
-
-### 2.1. How to analyze single text? <a id="howToAnalyseText"></a>
-
-To analyze single text please open _Analysis_ tab:
-
-![text-analysis](https://github.com/Smabbler/Docs/assets/171017870/d3e4fa4a-c0f0-4e0f-8b45-7b1a7239dc7b)
-
-In `Step 1.` section select language model that will be used during analysis. You can choose between pre-defined and custom models.
-
-In `Step 2.` section type text to analyze. If you choose pre-defined model, there will be buttons with sample texts.
-
-Next, click `Analyze` button and wait for results:
-
-![text-analysis-results](https://github.com/Smabbler/Docs/assets/171017870/9fca10ef-60bc-4fb2-9085-28907170c080)
-
-For more details and results explanation please look [Here](https://github.com/Smabbler/Docs/wiki/Analysis-Guide)
-
-### 2.2. How to analyze CSV text file? <a id="howToAnalyseCsv"></a>
-
-To analyze CSV text file please open _Analysis_ tab and then, from top bar menu choose _CSV File_:
-
-![csv-analysis](https://github.com/Smabbler/Docs/assets/171017870/3c34ad41-a463-4c07-8b7e-f033156107d0)
-
-To load file, click `BROWSE...` button and select file, or just drop file in upload area using local file browser.
-
-After uploading, select ID (`Step 1.`) and text (`Step 2.`) column in configurator. You can preview CSV file content by clicking `Preview csv` button.
-
-If you want other column(s) to be included in analysis results you can select these column(s) in `Step 3`.
-
-![csv-analysis-column-config](https://github.com/Smabbler/Docs/assets/171017870/374a8b9c-ce5e-4071-8e13-97e649287001)
-
-To continue, click `Load` button. Next, select which language model should be used to text analysis:
-
-![csv-analysis-model-select](https://github.com/Smabbler/Docs/assets/171017870/fbdb10e8-b937-44f8-be7e-f406743bb523)
-
-Finally, run analysis by clicking `Analyze` button and wait for completion.
-
-In last view you can review analysis results:
-
-![csv-analysis-results](https://github.com/Smabbler/Docs/assets/171017870/37c1d21c-51ae-4db3-8ba2-11ca57d75352)
-
-For more details and results explanation please look [Here](https://github.com/Smabbler/Docs/wiki/Analysis-Guide)
-
-### 2.3. How to get API Key? <a id="howToGetApiKey"></a>
-
-To get your API key go to _Account tab_. API key can be found in `API` section. 
-
-If everything is OK, key status should be `Active` and key value can be viewed od copied using built-in buttons:
-
-![account-api-key](https://github.com/Smabbler/Docs/assets/171017870/31814111-8068-47d3-b50d-752f1c0987c5)
-
-If your subscription is not active key may be unavailable or not active:
-
-![account-api-key-inactive](https://github.com/Smabbler/Docs/assets/171017870/e95fa454-22d0-4469-be85-fee62b968193)
-
-### 2.4. How to roll API Key? <a id="howToRollApiKey"></a>
-
-If you suspect that your API key has leaked or been compromised, you should roll the key. 
-
-Doing so will invalidate your current API key and create new one.
-
-To roll API key open _Account tab_, and then in _API_ section clik `ROLL API KEY` button:
-
-![account-api-key-roll](https://github.com/Smabbler/Docs/assets/171017870/37ec92d1-986e-43d1-8ff0-a175404cd3de)
-
-After clicking, confirmation dialog will pop-up. If you are sure, please confirm key roll:
-
-![account-api-key-roll-dialog](https://github.com/Smabbler/Docs/assets/171017870/744b582d-cc61-4575-90a9-0fc68b901679)
-
-After that, key status will change to `Pending` for few moments, to later new key become available:
-
-![account-api-key-roll-pending](https://github.com/Smabbler/Docs/assets/171017870/8108bdab-fdcf-419c-9ac7-b39a95ff5832)
-
-![account-api-key-roll-new-key](https://github.com/Smabbler/Docs/assets/171017870/88c0ddd8-9b84-4a11-aeea-bd26b69468f9)
-
-Please note that API key creation timestamp will also update, which can be used for key identification.
-
-
-
-
