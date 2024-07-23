@@ -8,7 +8,7 @@ Please see [this article](https://github.com/Smabbler/Docs/wiki/Account-&-Access
 
 ---
 
-## Table of contents
+## Contents
 
 - [1. Portal functionalities](#functionalities)
   * [1.1. Account & API access management](#accountAndApiManagement)
