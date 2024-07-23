@@ -188,7 +188,7 @@ Send the request and wait for the response:
 
 At this stage, the analysis was initialized by Smabbler system. The request result contains an `operationId` field, which is a unique analysis identifier. This identifier is needed for analysis status checks and / or analysis results gathering.
 
-### 2.2.2. Check analysis status <a id="apiTypicalUseExampleStatus"></a>
+#### 2.2.2. Check analysis status <a id="apiTypicalUseExampleStatus"></a>
 
 After initializing the analysis you can check its status. You will need the `operationId` identifier from the previous step (`/analysis/initialize` request response).
 
