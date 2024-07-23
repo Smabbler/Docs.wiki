@@ -16,28 +16,46 @@ In the `Analysis` section, you can analyze your own text (up to 4000 characters)
 
 If you choose the `Text` path:
 
-1. Select a predefined topical model or your own text model (if activated). Clicking on a predefined model will display more information about it underneath.
-2. Insert your own text in the text field area or choose from ready-made example sentences. Once the analysis is finished, you will see a results page with five tabs.
+* First, select a predefined topical model or your own text model (if activated). Clicking on a predefined model will display more information about it underneath.
+* Next, insert your own text in the text field area or choose from ready-made example sentences. Once the analysis is finished, you will see a results page with five tabs.
+
+![text path analysis example](https://github.com/user-attachments/assets/66c1cd2c-522b-401d-b391-049006379612)
 
 ### 1.1. Text Path Analysis Results <a id="textPathAnalysisResults"></a>
+
+_TIP: In the text preview window seen on the first four tabs, you can hover over a word to see a small tooltip with the word's unified base and type!_
 
 - `CLASSIFICATION`
   - In the table, you'll find the model used for processing your sentence, the category, and the result recognized by the applied model. The "Match A and B" section provides an explanation of the result.
 
+![classification result](https://github.com/user-attachments/assets/1f240b0c-7fc1-453b-bbb6-123b31acb639)
+
+
 - `CLAUSES`
   - Here, your sentence(s) are broken down into smaller parts called clauses.
 
+![clauses](https://github.com/user-attachments/assets/45677cb9-66e9-48cb-be6f-ca2cd76ae01c)
+
+
 - `PHRASES`
   - Here, your sentence(s) are broken down into their constituent parts and classified into various grammatical phrases to help you understand their structure and relationships within the sentences.
+
+![phrases](https://github.com/user-attachments/assets/e79f7285-d1d5-49ae-935c-ef8c0e89efe3)
+
 
 - `GRAMMAR`
   - Here, the grammatical structures of your sentence(s) are identified. Each relationship describes how one word or phrase is connected to another in terms of grammatical structure and semantic meaning. This tab divides phrases into verb and noun phrases and assigns roles to each word or phrase.
   Underneath the field with your text, you can find the detected language.
 
+![grammar noun](https://github.com/user-attachments/assets/d6d7c6b0-09ae-451b-9e5f-33788d92af20)
+
+![grammar verb](https://github.com/user-attachments/assets/71ca4c83-6865-42a6-88f9-b0b6effed798)
+
 - `JSON`
   - Here, you can find a structured, machine-readable output of the entire text analysis in JSON format.
 
-In the text preview window seen on the first four tabs, you can hover over a word to see a small tooltip with the word's unified base and type.
+![JSON](https://github.com/user-attachments/assets/7ad0cb95-cf26-425d-bc6c-f260315c5d25)
+
 
 
 ## 2. CSV File Analysis <a id="csvFileAnalysis"></a>
