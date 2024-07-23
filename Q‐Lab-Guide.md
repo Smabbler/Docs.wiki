@@ -1,8 +1,20 @@
-## 1. QueryLab
-
 QueryLab is a powerful tool for creating custom language models for text labeling and classification in just a few simple steps.
 
-### 1.1. Model List <a id="modelList"></a>
+## Contents
+
+-   [1. Model List](#modelList)
+-   [2. Creating a New Text Model](#newModelCreation)
+    -   [2.1. Without file model building](#withoutFileModel)
+        -   [2.1.1. Expanding Your Query](#queryExpansion)
+        -   [2.1.2. Building Your Query](#queryBuilding)
+    -   [2.2. Annotating text](#textAnnotation)
+    -   [2.3. With file model building](#fileModelBuilding)
+    -   [2.4. Queries preview and model generation](#queryPreviewAndGeneration)
+-   [3. Model activation](#modelActivation)
+---
+
+
+## 1. Model List <a id="modelList"></a>
 
 In this section, you will find a list of your private models, each with one of three statuses:
 
@@ -14,8 +26,9 @@ Each text model is identified by a unique `ID` field, which can be used for Smab
 
 ![obraz](https://github.com/Smabbler/Docs/assets/171017870/a7b18179-bab5-448a-a086-8d850b9956de)
 
+---
 
-### 1.2. Creating a New Text Model
+## 2. Creating a New Text Model <a id="newModelCreation"></a>
 
 To create a new text model:
 
@@ -29,7 +42,7 @@ You can switch between scenarios at any time by clicking the gray button on the 
 
 ![selected scenario](https://github.com/user-attachments/assets/a3cd9f38-33ce-4f03-a8a1-097b283c26b9)
 
-#### 1.2.1. Without file model building
+### 2.1. Without file model building <a id="withoutFileModel"></a>
 
 In this section, you can create your query using words, phrases, or predefined clusters.
 
@@ -43,7 +56,7 @@ It can be a single word, topic, phrase, or value that your text model has to ext
 
 You can build concepts using words written together (e.g., query *"car problem"* will identify all car-related problems) or separately (e.g., *"car"* + *"problem"*) to identify information related to cars and/or problems.
 
-#### 1.2.2. Expanding Your Query
+#### 2.1.1. Expanding Your Query <a id="queryExpansion"></a>
 
 You can use clusters to expand your query:
 
@@ -53,7 +66,7 @@ You can use clusters to expand your query:
 
 Predefined clusters are available in various topical domains. Double-click to add them to your topic / label or context section.
 
-#### 1.2.3. Building Your Query
+#### 2.1.2. Building Your Query <a id="queryBuilding"></a>
 
 To build a query, there are two options:
 
@@ -66,9 +79,10 @@ To build a query, there are two options:
 
 You can configure and build as many queries as you want.
 
-### 1.3. Annotating text
+### 2.2. Annotating text <a id="textAnnotation"></a>
 
-For the entered text, select the desired annotation type to identify specific linguistic elements:
+For the entered text, select the desired annotation type to identify specific linguistic elements.
+
 
 - `All`: Annotates all phrases.
 - `Noun Phrase`: Labels noun phrases, which include a noun and its modifiers.
@@ -85,13 +99,17 @@ example sentence: _The little girl wandered through the beautiful garden, pausin
 
 ![descriptive phrases](https://github.com/user-attachments/assets/4506f0b8-8e43-4c7a-b21f-f347e3ebe84b)
 
-### 1.4. Queries preview and model generation
+### 2.3. With file model building <a id="fileModelBuilding"></a>
+
+### 2.4. Queries preview and model generation <a id="queryPreviewAndGeneration"></a>
 
 In the `MY QUERIES` section, you can review your built queries, preview matched clusters' content, and modify them by removing words/groups from the base and context fields.
 
 To generate your text model, select the query(ies) you want to use and click the `GENERATE YOUR MODEL` button. You will be redirected to the list of your private text models, where you can activate your model for use in analysis.
 
-### 1.5. Model activation
+---
+
+## 3. Model activation <a id="modelActivation"></a>
 
 If there is already an active model, click the toggle button of the model you want to activate and confirm in the pop-up window that you want to deactivate the currently active model and activate the chosen one. Your models will have a `pending activation` or a `pending inactivation` status during this process.
 
