@@ -1,5 +1,7 @@
 QueryLab is a powerful tool for creating custom language models for text labeling and classification in just a few simple steps.
 
+---
+
 ## Contents
 
 -   [1. Model List](#modelList)
