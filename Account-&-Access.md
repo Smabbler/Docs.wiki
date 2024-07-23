@@ -1,4 +1,3 @@
-# Account & Access
 
 To get started with Smabbler, first you need an account. You will find the necessary information below.
 
