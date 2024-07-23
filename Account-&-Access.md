@@ -3,7 +3,7 @@ To get started with Smabbler, first you need an account. You will find the neces
 
 ---
 
-## Table of contents
+## Contents
 
 - [1. How to get access to Smabbler?](#howToGetAccess)
   * [1.1. How to get free early access to Smabbler?](#howToyGetFreeEarlyAccess)
