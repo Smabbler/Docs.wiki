@@ -182,4 +182,4 @@ Send the request and wait for the response:
 
 ![obraz](https://github.com/Smabbler/Docs/assets/171017870/1a3efd33-4624-44ba-b0c1-7720b574c0f1)
 
-The analysis results can be found in `result` field of JSON response body. Click [!here! docs needed](https://link.to/result/docs) to view the results structure docs.
+The analysis results can be found in the `result` field of JSON response body. Click [!here! docs needed](https://link.to/result/docs) to view the results structure docs.
