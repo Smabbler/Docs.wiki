@@ -85,11 +85,15 @@ You can configure and build as many queries as you want.
 
 For the entered text, select the desired annotation type to identify specific linguistic elements.
 
-
-- `All`: Annotates all phrases.
-- `Noun Phrase`: Labels noun phrases, which include a noun and its modifiers.
+![annotation](https://github.com/user-attachments/assets/d50fde7e-c859-431c-9d33-ff03972bcaa9)
 
 example sentence: _The little girl wandered through the beautiful garden, pausing occasionally to smell the fragrant flowers._
+
+- `All`: Annotates all phrases.
+
+![annotate all](https://github.com/user-attachments/assets/993407a0-9d43-4239-b492-31e2a729477a)
+
+- `Noun Phrase`: Labels noun phrases, which include a noun and its modifiers.
 
 ![noun phrases](https://github.com/user-attachments/assets/b78dabe3-fa24-4117-b510-b18de99a5227)
 
