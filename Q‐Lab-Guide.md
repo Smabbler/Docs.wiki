@@ -4,11 +4,11 @@ QueryLab is a powerful tool for creating custom language models for text labelin
 
 ## Contents
 
--   [1. Model List](#modelList)
--   [2. Creating a New Text Model](#newModelCreation)
+-   [1. Model list](#modelList)
+-   [2. Creating a new text model](#newModelCreation)
     -   [2.1. Without file model building](#withoutFileModel)
-        -   [2.1.1. Expanding Your Query](#queryExpansion)
-        -   [2.1.2. Building Your Query](#queryBuilding)
+        -   [2.1.1. Expanding your query](#queryExpansion)
+        -   [2.1.2. Building your query](#queryBuilding)
     -   [2.2. Annotating text](#textAnnotation)
     -   [2.3. With file model building](#fileModelBuilding)
     -   [2.4. Queries preview and model generation](#queryPreviewAndGeneration)
@@ -16,7 +16,7 @@ QueryLab is a powerful tool for creating custom language models for text labelin
 ---
 
 
-## 1. Model List <a id="modelList"></a>
+## 1. Model list <a id="modelList"></a>
 
 In this section, you will find a list of your private models, each with one of three statuses:
 
@@ -30,7 +30,7 @@ Each text model is identified by a unique `ID` field, which can be used for Smab
 
 ---
 
-## 2. Creating a New Text Model <a id="newModelCreation"></a>
+## 2. Creating a new text model <a id="newModelCreation"></a>
 
 To create a new text model:
 
@@ -58,7 +58,7 @@ It can be a single word, topic, phrase, or value that your text model has to ext
 
 You can build concepts using words written together (e.g., query *"car problem"* will identify all car-related problems) or separately (e.g., *"car"* + *"problem"*) to identify information related to cars and/or problems.
 
-#### 2.1.1. Expanding Your Query <a id="queryExpansion"></a>
+#### 2.1.1. Expanding your query <a id="queryExpansion"></a>
 
 You can use clusters to expand your query:
 
@@ -68,7 +68,7 @@ You can use clusters to expand your query:
 
 Predefined clusters are available in various topical domains. Double-click to add them to your topic / label or context section.
 
-#### 2.1.2. Building Your Query <a id="queryBuilding"></a>
+#### 2.1.2. Building your query <a id="queryBuilding"></a>
 
 To build a query, there are two options:
 
