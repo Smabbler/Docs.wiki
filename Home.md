@@ -19,4 +19,4 @@ Welcome to the Smabbler Portal Wiki! This guide will help you navigate through v
 ---
 To learn more about Galaxia, our Graph Language Model, and Smabbler's cutting-edge technology, check out our detailed [whitepaper](https://smabblerdefaultcdnstg.blob.core.windows.net/smabblergalaxia/Smabbler%20Galaxia%20-%20White%20Paper.pdf).
 
-For any further assistance or inquiries, feel free to reach out through Discord or visit [www.smabbler.com](https://www.smabbler.com/) to find out more.
+For any further assistance or inquiries, feel free to reach out through [Discord](https://discord.gg/vFFzJkeJ) or visit [www.smabbler.com](https://www.smabbler.com/) to find out more.
