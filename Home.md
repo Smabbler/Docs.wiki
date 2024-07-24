@@ -2,7 +2,7 @@ Welcome to the Smabbler Portal Wiki! This guide will help you navigate through v
 
 ---
 
-### Key Sections
+### Key sections
 
 - To find out how to get access to Smabbler Portal or upgrade your subscription, go to [Account & Access](https://github.com/Smabbler/Docs/wiki/Account-&-Access).
 
