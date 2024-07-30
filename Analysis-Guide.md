@@ -8,7 +8,7 @@ In the `Analysis` section, you can analyze your own text (up to 4000 characters)
   * [1.1. Text path analysis results](#textPathAnalysisResults)
 - [2. CSV file analysis](#csvFileAnalysis)
   * [2.1. CSV file analysis results](#csvFileAnalysisResults)
-  * [2.2. Supported CSV standards](#csvSupportedStandards)
+  * [2.2. Supported CSV standard](#csvSupportedStandard)
 
 
 ---
@@ -64,7 +64,7 @@ _TIP: In the text preview window seen on the first four tabs, you can hover over
 
 If you choose the `CSV file` path:
 
-1. Upload your CSV file containing the dataset. Ensure that your file complies with the [supported standards](https://github.com/Smabbler/Docs/wiki/Analysis-Guide/_edit#22-supported-csv-standards-). You can upload it by dragging the file to the drop area or click on the `BROWSE...` button and select a file. Remember that in this version, you'll see results for the first 100 records.
+1. Upload your CSV file containing the dataset. Ensure that your file complies with the [supported standard](https://github.com/Smabbler/Docs/wiki/Analysis-Guide/_edit#22-supported-csv-standard-). You can upload it by dragging the file to the drop area or click on the `BROWSE...` button and select a file. Remember that in this version, you'll see results for the first 100 records.
 
 ![csv file path](https://github.com/user-attachments/assets/759520d6-0c8b-4e28-b817-ca985bdcabdb)
 
@@ -103,9 +103,9 @@ Once the analysis process is finished, you will see three buttons:
 - `Visualizations`
   - Here you can view your classified data in pie and bar chart formats.
 
-### 2.2. Supported CSV standards <a id="csvSupportedStandards"></a>
+### 2.2. Supported CSV standard <a id="csvSupportedStandard"></a>
 
-To ensure compatibility and successful analysis, your CSV files must adhere to the following standards:
+To ensure compatibility and successful analysis, your CSV files must adhere to the following standard:
 
 -   **Delimiter**: Semicolon (`;`)
 -   **Encoding**: UTF-8
